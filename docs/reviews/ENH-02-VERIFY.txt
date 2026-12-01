@@ -1,0 +1,13 @@
+ENH-02 verification — 2026-12-01
+
+Command: npm run verify
+
+> northline-build-next@0.2.0 verify
+> npm run typecheck && npm run build && npm run check
+
+Typecheck: tsc --noEmit — clean
+Build: next build — compiled successfully; all ten static pages generated
+Check: node tools/check-static.mjs — STATIC CHECKS: 333 passed / 0 failed
+Result: ALL STATIC CHECKS PASSED
+
+Scope: Home-only Tectonic Editorial rebuild approved 2026-12-01. Shared header/footer and the other seven routes were not changed.

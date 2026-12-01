@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ENH-05 — Tectonic rollout to all pages</title>
+    <style>
+      :root {
+        /* D1B3 — current non-Home system */
+        --d1-surface: #f4f2ec;
+        --d1-raised: #fffdf8;
+        --d1-tint: #e6e2d6;
+        --d1-ink: #111111;
+        --d1-muted: #6a6a60;
+        --d1-line: #c4c8c0;
+        --d1-navy: #0b2545;
+        --d1-navy-ink: #f6f3ea;
+        --d1-action: #e85d04;
+        /* Tectonic — approved Home system, proposed globally */
+        --t-night: #0c1421;
+        --t-lowest: #070e1b;
+        --t-low: #141c29;
+        --t-highest: #2d3543;
+        --t-on: #dbe2f5;
+        --t-secondary: #cac6bd;
+        --t-warm: #e4beb4;
+        --t-sand: #e7e2d8;
+        --t-sand-deep: #ebe6dc;
+        --t-ink: #121d2f;
+        --t-muted: #5f5b53;
+        --t-line: #d8d1c3;
+        --t-signal: #ff5722;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--t-night);
+        color: var(--t-on);
+        font-family: "Segoe UI", system-ui, sans-serif;
+        line-height: 1.5;
+      }
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 14px 24px;
+        border-bottom: 1px solid var(--t-highest);
+        background: var(--t-lowest);
+      }
+      .tag {
+        border: 1px solid var(--t-signal);
+        color: var(--t-signal);
+        font: 600 12px/1 ui-monospace, monospace;
+        letter-spacing: 0.04em;
+        padding: 8px 10px;
+      }
+      .topbar p {
+        margin: 0;
+        color: var(--t-secondary);
+        font: 12px/1.4 ui-monospace, monospace;
+      }
+      .key {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 1px;
+        background: var(--t-highest);
+        border-bottom: 1px solid var(--t-highest);
+      }
+      .key > div {
+        padding: 16px 24px;
+        background: var(--t-night);
+        font: 12px/1.6 ui-monospace, monospace;
+        color: var(--t-secondary);
+      }
+      .key strong { color: var(--t-on); font-weight: 600; }
+      .swatch {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        margin-right: 6px;
+        vertical-align: -1px;
+        border: 1px solid var(--t-highest);
+      }
+      main { padding: 32px 24px 64px; }
+      .route { max-width: 1280px; margin: 0 auto 40px; }
+      .route > h2 {
+        margin: 0 0 12px;
+        font: 600 13px/1.2 ui-monospace, monospace;
+        letter-spacing: 0.04em;
+        color: var(--t-secondary);
+        text-transform: none;
+      }
+      .pair {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1px;
+        background: var(--t-highest);
+        border: 1px solid var(--t-highest);
+      }
+      .panel { min-width: 0; padding: 24px; }
+      .before { background: var(--d1-surface); color: var(--d1-ink); }
+      .after { background: var(--t-night); color: var(--t-on); }
+      .label {
+        margin: 0 0 18px;
+        font: 600 12px/1.2 ui-monospace, monospace;
+        letter-spacing: 0.04em;
+      }
+      .before .label { color: var(--d1-muted); }
+      .after .label { color: var(--t-signal); }
+      .hero {
+        padding: 20px;
+        border: 1px solid;
+      }
+      .before .hero { border-color: var(--d1-line); background: var(--d1-tint); }
+      .after .hero { border-color: var(--t-highest); background: var(--t-low); }
+      .kicker {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font: 500 11px/1.4 ui-monospace, monospace;
+        letter-spacing: 0.04em;
+      }
+      .before .kicker { color: var(--d1-muted); }
+      .after .kicker { color: var(--t-secondary); }
+      .square { width: 8px; height: 8px; flex: none; }
+      .before .square { background: var(--d1-action); }
+      .after .square { background: var(--t-signal); }
+      h3 {
+        margin: 12px 0 8px;
+        font-size: 28px;
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+        font-weight: 600;
+      }
+      .lede {
+        margin: 0;
+        max-width: 52ch;
+        font-size: 14px;
+      }
+      .before .lede { color: var(--d1-muted); }
+      .after .lede { color: var(--t-warm); }
+      .sheet {
+        margin-top: 16px;
+        padding: 18px;
+        border: 1px solid;
+      }
+      .before .sheet { border-color: var(--d1-line); background: var(--d1-raised); }
+      .after .sheet { border-color: var(--t-line); background: var(--t-sand-deep); color: var(--t-ink); }
+      .sheet h4 {
+        margin: 0 0 4px;
+        font-size: 20px;
+        line-height: 1.1;
+        font-weight: 600;
+      }
+      .sheet .sub {
+        margin: 0 0 14px;
+        font: 11px/1.5 ui-monospace, monospace;
+        color: var(--t-muted);
+      }
+      .before .sheet .sub { color: var(--d1-muted); }
+      .ledger {
+        border-top: 1px solid;
+      }
+      .before .ledger { border-color: var(--d1-line); }
+      .after .ledger { border-color: var(--t-line-strong, var(--t-line)); }
+      .row {
+        display: grid;
+        grid-template-columns: 42px 1fr;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px solid;
+        font-size: 13px;
+      }
+      .before .row { border-color: var(--d1-line); }
+      .after .row { border-color: var(--t-line); }
+      .row span {
+        font: 500 11px/1.5 ui-monospace, monospace;
+        color: var(--t-muted);
+      }
+      .before .row span { color: var(--d1-muted); }
+      .cells {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1px;
+        margin-top: 14px;
+        border: 1px solid;
+      }
+      .before .cells { border-color: var(--d1-line); background: var(--d1-line); }
+      .after .cells { border-color: var(--t-line-strong, var(--t-line)); background: var(--t-line); }
+      .cell {
+        min-height: 66px;
+        padding: 10px;
+        font: 11px/1.4 ui-monospace, monospace;
+      }
+      .before .cell { background: var(--d1-raised); color: var(--d1-muted); }
+      .after .cell { background: var(--t-sand); color: var(--t-ink); }
+      .cell strong {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 18px;
+        font-weight: 600;
+      }
+      .slate {
+        margin-top: 16px;
+        padding: 18px;
+        border: 1px solid var(--t-highest);
+        background: var(--t-low);
+        color: var(--t-on);
+      }
+      .slate p { margin: 0; font: 12px/1.5 ui-monospace, monospace; color: var(--t-secondary); }
+      .footer-preview {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1px;
+        border: 1px solid var(--t-highest);
+        background: var(--t-highest);
+      }
+      .footer-preview > div { padding: 24px; font: 12px/1.6 ui-monospace, monospace; }
+      .footer-preview .before { color: var(--d1-navy-ink); background: var(--d1-navy); }
+      .footer-preview .after { color: var(--t-secondary); background: var(--t-night); }
+      .notes {
+        max-width: 1280px;
+        margin: 32px auto 0;
+        padding: 20px;
+        border: 1px solid var(--t-highest);
+        background: var(--t-low);
+        font: 12px/1.7 ui-monospace, monospace;
+        color: var(--t-secondary);
+      }
+      .notes strong { color: var(--t-on); }
+      @media (max-width: 900px) {
+        .pair, .footer-preview { grid-template-columns: 1fr; }
+        main { padding: 24px 16px 48px; }
+        .panel { padding: 18px; }
+        h3 { font-size: 24px; }
+      }
+      @media (max-width: 520px) {
+        .cells { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <span class="tag">MOCKUP, NOT THE BUILD</span>
+      <p>ENH-05 · Tectonic Editorial rollout · representative excerpts, not full page renders</p>
+    </div>
+
+    <div class="key" aria-label="Token key">
+      <div><strong>Current non-Home</strong><br /><span class="swatch" style="background:#f4f2ec"></span>surface / tint / raised<br /><span class="swatch" style="background:#0b2545"></span>block navy<br /><span class="swatch" style="background:#e85d04"></span>action orange</div>
+      <div><strong>Proposed global</strong><br /><span class="swatch" style="background:#0c1421"></span>night / low / highest<br /><span class="swatch" style="background:#ebe6dc"></span>sand / sand-deep<br /><span class="swatch" style="background:#ff5722"></span>signal square only</div>
+      <div><strong>Fixed</strong><br />Sentence case · weights 400–600 · existing fonts<br />No invented facts · no new motion · links and IDs preserved</div>
+    </div>
+
+    <main>
+      <article class="route">
+        <h2>Shared header and footer</h2>
+        <div class="pair">
+          <section class="panel before">
+            <p class="label">Before — D1B3 shell</p>
+            <div class="hero">
+              <p class="kicker">Melaka · Central &amp; Southern Region</p>
+              <h3>Northline Build Co.</h3>
+              <p class="lede">Home · Services · Projects · Process · About · Contact</p>
+            </div>
+            <div class="sheet">
+              <h4>Footer directory</h4>
+              <p class="sub">Navy field, grouped links, demonstration disclosure</p>
+            </div>
+          </section>
+          <section class="panel after">
+            <p class="label">After — Tectonic shell</p>
+            <div class="hero">
+              <p class="kicker"><span class="square"></span>Northline Build Co. · Melaka · demonstration site</p>
+              <h3>Five routes plus Contact</h3>
+              <p class="lede">Night field, hairline utility strip, mono metadata, signal square only.</p>
+            </div>
+            <div class="sheet">
+              <h4>Footer ledger</h4>
+              <p class="sub">Night field, highest hairlines, grouped directory, mono disclosure</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article class="route">
+        <h2>Services</h2>
+        <div class="pair">
+          <section class="panel before">
+            <p class="label">Before — tinted intro, card grid</p>
+            <div class="hero">
+              <p class="kicker">Page intro</p>
+              <h3>What we take on</h3>
+              <p class="lede">Scope is written down before work begins. Each package has an inclusion list, an exclusion list, access notes, and the decisions that release the next stage.</p>
+            </div>
+            <div class="sheet">
+              <h4>Four connected streams</h4>
+              <p class="sub">Surface-tint section, four raised cards</p>
+              <div class="cells">
+                <div class="cell"><strong>01</strong>Site preparation</div>
+                <div class="cell"><strong>02</strong>Structure and envelope</div>
+                <div class="cell"><strong>03</strong>Interior build-out</div>
+              </div>
+            </div>
+          </section>
+          <section class="panel after">
+            <p class="label">After — night ledger, sand sheets</p>
+            <div class="hero">
+              <p class="kicker"><span class="square"></span>Section 01 / scope</p>
+              <h3>What we take on</h3>
+              <p class="lede">Scope is written down before work begins. Each package has an inclusion list, an exclusion list, access notes, and the decisions that release the next stage.</p>
+            </div>
+            <div class="sheet">
+              <h4>Four connected streams</h4>
+              <p class="sub">Section 02 / scope register</p>
+              <div class="ledger">
+                <div class="row"><span>01</span><div>Site preparation</div></div>
+                <div class="row"><span>02</span><div>Structure and envelope</div></div>
+                <div class="row"><span>03</span><div>Interior build-out</div></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article class="route">
+        <h2>Projects</h2>
+        <div class="pair">
+          <section class="panel before">
+            <p class="label">Before — surface intro and raised cards</p>
+            <div class="hero">
+              <p class="kicker">Project register</p>
+              <h3>Work, shown plainly</h3>
+              <p class="lede">Twelve representative entries: six in Malaysia and six in Taiwan. Names, dates, values, and outcomes are deliberately absent.</p>
+            </div>
+            <div class="cells">
+              <div class="cell"><strong>12</strong>Total entries</div>
+              <div class="cell"><strong>06</strong>Malaysia</div>
+              <div class="cell"><strong>06</strong>Taiwan</div>
+            </div>
+          </section>
+          <section class="panel after">
+            <p class="label">After — night hero and hairline register</p>
+            <div class="hero">
+              <p class="kicker"><span class="square"></span>Section 01 / representative register</p>
+              <h3>Work, shown plainly</h3>
+              <p class="lede">Twelve representative entries: six in Malaysia and six in Taiwan. Names, dates, values, and outcomes are deliberately absent.</p>
+            </div>
+            <div class="cells">
+              <div class="cell"><strong>12</strong>Total entries</div>
+              <div class="cell"><strong>06</strong>Malaysia</div>
+              <div class="cell"><strong>06</strong>Taiwan</div>
+            </div>
+            <div class="slate">
+              <p>Malaysia / Taiwan card groups → sand sheets, slate image frames, mono “Details pending” metadata.</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article class="route">
+        <h2>Process</h2>
+        <div class="pair">
+          <section class="panel before">
+            <p class="label">Before — page intro and raised stage cards</p>
+            <div class="hero">
+              <p class="kicker">Delivery stages</p>
+              <h3>A build runs in four stages</h3>
+              <p class="lede">Look, Plan, Build, and Hand over describe what has to be true before the next package starts.</p>
+            </div>
+            <div class="cells">
+              <div class="cell"><strong>01</strong>Look</div>
+              <div class="cell"><strong>02</strong>Plan</div>
+              <div class="cell"><strong>03</strong>Build</div>
+            </div>
+          </section>
+          <section class="panel after">
+            <p class="label">After — night intro, slate stage panels</p>
+            <div class="hero">
+              <p class="kicker"><span class="square"></span>Section 01 / delivery sequence</p>
+              <h3>A build runs in four stages</h3>
+              <p class="lede">Look, Plan, Build, and Hand over describe what has to be true before the next package starts.</p>
+            </div>
+            <div class="slate">
+              <p>01 Look · 02 Plan · 03 Build · 04 Hand over — four equal panels with hairline dividers and mono numbers.</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article class="route">
+        <h2>Safety</h2>
+        <div class="pair">
+          <section class="panel before">
+            <p class="label">Before — tinted intro, navy statement</p>
+            <div class="hero">
+              <p class="kicker">Site controls</p>
+              <h3>Safety is how the site is run</h3>
+              <p class="lede">This page describes an approach, not a certification claim. No incident statistics, awards, or accreditations are published here.</p>
+            </div>
+            <div class="sheet">
+              <h4>Controls first</h4>
+              <p class="sub">Block-navy statement band</p>
+            </div>
+          </section>
+          <section class="panel after">
+            <p class="label">After — night intro, slate statement</p>
+            <div class="hero">
+              <p class="kicker"><span class="square"></span>Section 01 / site controls</p>
+              <h3>Safety is how the site is run</h3>
+              <p class="lede">This page describes an approach, not a certification claim. No incident statistics, awards, or accreditations are published here.</p>
+            </div>
+            <div class="slate">
+              <p>Controls first · Records with the work · No invented proof</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article class="route">
+        <h2>About</h2>
+        <div class="pair">
+          <section class="panel before">
+            <p class="label">Before — paired surface story and tinted bands</p>
+            <div class="hero">
+              <p class="kicker">Company</p>
+              <h3>A worksite culture, not a showroom</h3>
+              <p class="lede">Good construction is mostly ordinary decisions made at the right time.</p>
+            </div>
+            <div class="sheet">
+              <h4>Four rules we keep</h4>
+              <p class="sub">Statement band + raised fact cards</p>
+            </div>
+          </section>
+          <section class="panel after">
+            <p class="label">After — night hero, sand culture sheet</p>
+            <div class="hero">
+              <p class="kicker"><span class="square"></span>Section 01 / company</p>
+              <h3>A worksite culture, not a showroom</h3>
+              <p class="lede">Good construction is mostly ordinary decisions made at the right time.</p>
+            </div>
+            <div class="sheet">
+              <h4>Four rules we keep</h4>
+              <p class="sub">Section 02 / working rules</p>
+              <div class="ledger">
+                <div class="row"><span>01</span><div>Look before quoting</div></div>
+                <div class="row"><span>02</span><div>One decision trail</div></div>
+                <div class="row"><span>03</span><div>Short, honest progress notes</div></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article class="route">
+        <h2>Contact and FAQ</h2>
+        <div class="pair">
+          <section class="panel before">
+            <p class="label">Before — tinted status band and raised cards</p>
+            <div class="hero">
+              <p class="kicker">Contact</p>
+              <h3>Contact and company details</h3>
+              <p class="lede">This page publishes only the details supplied by the owner. There is no form and no message is sent from this site.</p>
+            </div>
+            <div class="sheet">
+              <h4>Questions before the first brief</h4>
+              <p class="sub">FAQ raised accordion and next-step cards</p>
+            </div>
+          </section>
+          <section class="panel after">
+            <p class="label">After — night status ledger and FAQ ledger</p>
+            <div class="hero">
+              <p class="kicker"><span class="square"></span>Section 01 / company details</p>
+              <h3>Contact and company details</h3>
+              <p class="lede">This page publishes only the details supplied by the owner. There is no form and no message is sent from this site.</p>
+            </div>
+            <div class="sheet">
+              <h4>Questions before the first brief</h4>
+              <p class="sub">Section 02 / common questions</p>
+              <div class="ledger">
+                <div class="row"><span>01</span><div>What scope is covered?</div></div>
+                <div class="row"><span>02</span><div>Where is the work shown?</div></div>
+                <div class="row"><span>03</span><div>What is still pending?</div></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <div class="footer-preview">
+        <div class="before">Before shell: block navy directory, D1B3 action orange, raised cards.</div>
+        <div class="after">After shell: tectonic night directory, highest hairlines, mono disclosure, signal square only on key actions.</div>
+      </div>
+
+      <div class="notes">
+        <strong>Proposal notes</strong><br />
+        1. Replace D1B3 `surface.*` and `block.*` usage across the shared shell and seven routes with the existing `tectonic.*` tokens.<br />
+        2. Keep every route, heading, ID, link, content string, and truth caveat unchanged.<br />
+        3. Use night heroes, sand content sheets, slate panels, hairline ledgers, and mono section metadata.<br />
+        4. Keep the ENH-03 desktop type scale at 1440px+ and the 861px/860px responsive thresholds.<br />
+        5. No new fonts, images, motion, gradients, glows, or invented facts.
+      </div>
+    </main>
+  </body>
+</html>

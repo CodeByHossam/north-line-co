@@ -1,0 +1,118 @@
+{
+  "desktop-1440": {
+    "overflow": false,
+    "headerHeight": 114,
+    "heroHeight": 786,
+    "headerPlusHero": 900,
+    "headerLinks": [
+      "N/NORTHLINE BUILD CO.",
+      "Home",
+      "Services",
+      "Projects",
+      "Process",
+      "About",
+      "Contact",
+      "Home",
+      "Services",
+      "Projects",
+      "Process",
+      "About",
+      "Contact"
+    ],
+    "heroActions": [
+      "See the work",
+      "How we work"
+    ],
+    "h1": {
+      "fontSize": "96px",
+      "fontWeight": "500",
+      "textTransform": "none",
+      "lineHeight": "99.84px",
+      "letterSpacing": "-1.92px",
+      "textWrap": "balance"
+    },
+    "h2": {
+      "fontSize": "57.6px",
+      "fontWeight": "500",
+      "textTransform": "none",
+      "lineHeight": "62.208px",
+      "letterSpacing": "-0.576px",
+      "textWrap": "balance"
+    },
+    "h3": {
+      "fontSize": "21.6px",
+      "fontWeight": "500",
+      "textTransform": "none",
+      "lineHeight": "25.92px",
+      "letterSpacing": "normal"
+    },
+    "lede": {
+      "fontSize": "18px",
+      "lineHeight": "28.8px",
+      "textWrap": "pretty"
+    },
+    "meta": {
+      "fontSize": "12px",
+      "lineHeight": "16.8px",
+      "letterSpacing": "normal"
+    }
+  },
+  "mobile-390": {
+    "overflow": false,
+    "headerHeight": 114,
+    "heroHeight": 828,
+    "headerPlusHero": 942,
+    "headerLinks": [
+      "N/NORTHLINE BUILD CO.",
+      "Home",
+      "Services",
+      "Projects",
+      "Process",
+      "About",
+      "Contact",
+      "Home",
+      "Services",
+      "Projects",
+      "Process",
+      "About",
+      "Contact"
+    ],
+    "heroActions": [
+      "See the work",
+      "How we work"
+    ],
+    "h1": {
+      "fontSize": "54.4px",
+      "fontWeight": "500",
+      "textTransform": "none",
+      "lineHeight": "56.576px",
+      "letterSpacing": "-1.088px",
+      "textWrap": "balance"
+    },
+    "h2": {
+      "fontSize": "33.6px",
+      "fontWeight": "500",
+      "textTransform": "none",
+      "lineHeight": "36.288px",
+      "letterSpacing": "-0.336px",
+      "textWrap": "balance"
+    },
+    "h3": {
+      "fontSize": "21.6px",
+      "fontWeight": "500",
+      "textTransform": "none",
+      "lineHeight": "25.92px",
+      "letterSpacing": "normal"
+    },
+    "lede": {
+      "fontSize": "18px",
+      "lineHeight": "28.8px",
+      "textWrap": "pretty"
+    },
+    "meta": {
+      "fontSize": "12px",
+      "lineHeight": "16.8px",
+      "letterSpacing": "normal"
+    }
+  }
+}

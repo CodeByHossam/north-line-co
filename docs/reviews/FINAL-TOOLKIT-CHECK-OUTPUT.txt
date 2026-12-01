@@ -1,0 +1,79 @@
+Root: C:\Users\dell\Desktop\USB\Vibe_Coding\Vibe-Coding-AI-MERN\static-web-test\static-web-ai-base
+Toolkit: static-web-ai-base
+
+[1/8] playbook structure
+  PROMPTS: 44 prompts / 44 copy buttons / 6 groups
+  ENHANCEMENT: 13 prompts / 13 copy buttons / 6 groups
+
+[2/8] forbidden patterns (expect zero)
+  'PROMPTS.md' ... clean
+  'create PROJECT_MAP.md' ... clean
+  'copy this file into the new project root' ... clean
+  'edit PROMPTS.md first' ... clean
+  'generated copy of PROMPTS.md' ... clean
+  'the user commits manually' ... clean
+  'ai-base/USER_STORIES.md' ... clean
+  'ai-base/SURGICAL_EDITING_PROTOCOL.md' ... clean
+  'ai-base/AGENTS.md' ... clean
+  'ai-base/SKILL_ROUTER.md' ... clean
+  'ai-base/protocols/' ... clean
+  'ai-base/templates/' ... clean
+  'static-web-ai-base/ai-base/' ... clean
+  'static-web-ai-base/docs/' ... clean
+  'docs/ui-ux/DESIGN_SYSTEM.md' ... clean
+  'full-stack-web/' ... clean
+  'static-web/' ... clean
+  'react-native/' ... clean
+
+[3/8] canonical phrases
+  live map path  ok
+  protocols say AI never runs git  ok
+  secret-check + push-reminder wording  ok
+  session-state wiring  ok
+  factory/protocol/router/skill paths  ok
+
+[4/8] planning system wiring
+  planning files + statuses  ok
+  factory boundary + generated docs  ok
+
+[5/8] referenced files exist
+  tools\setup.ps1  ok
+  tools\upgrade.ps1  ok
+  tools\check-rules.ps1  ok
+  tools\selftest.ps1  ok
+  prompts\PROMPTS.html  ok
+  prompts\ENHANCEMENT.html  ok
+  prompts\ui_ux_design_prompt.md  ok
+  templates\PROJECT_MAP.md  ok
+  templates\PROJECT_PLAN.md  ok
+  templates\USER_STORIES.md  ok
+  templates\FILE_MAP.template.md  ok
+  templates\docs\INDEX.template.md  ok
+  templates\docs\README.template.md  ok
+  templates\SESSION_END_STATE.template.md  ok
+  templates\gitignore.template  ok
+  templates\ui_ux_design_doc\design.md  ok
+  protocols\SKILL_ROUTER.md  ok
+  protocols\SKILL_ROUTER_INTEGRATION.md  ok
+  skills\README.md  ok
+  examples\sample-ai-base\README.md  ok
+  examples\sample-ai-base\ai-base\PROJECT_MAP.md  ok
+  examples\sample-ai-base\ai-base\PROJECT_PLAN.md  ok
+  examples\sample-ai-base\docs\USER_STORIES.md  ok
+  examples\sample-ai-base\ai-base\SESSION_END_STATE.md  ok
+  setup.ps1 factory + root contract  ok
+  upgrade.ps1 factory-only contract  ok
+  root .gitignore template  ok
+
+[6/8] skill references resolve
+  PROMPTS.html: 41 skill refs
+  ENHANCEMENT.html: 26 skill refs
+  skills: 67  routed: 67  missing refs: 0  categories: 11
+
+[7/8] every skill is routed
+  skills: 67  routed: 67  orphans: 0
+
+[8/8] SKILL.md cross-references resolve
+  checked: 67 skills  broken cross-refs: 0
+
+ALL CHECKS PASSED

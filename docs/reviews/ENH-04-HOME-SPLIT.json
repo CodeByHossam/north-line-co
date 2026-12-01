@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "scope": "Home-only ENH-04 scope / representative-work section split",
+  "build": "npm run verify: typecheck clean, build clean, 333 static checks passed / 0 failed",
+  "method": "Built static export served at http://127.0.0.1:4173/. Same-origin iframes emulated viewport widths for layout/DOM checks. Lazy-loaded image check was run on the main tab after scrolling to the document bottom. Browser console errors: 0.",
+  "homeStructure": {
+    "mainSectionOrder": ["hero", "services", "work", "process", "culture"],
+    "scopeSectionId": "services",
+    "workSectionId": "work",
+    "h1Count": 1,
+    "mainHeadingIds": ["home-system-title", "selected-work-title", "home-statement", "home-about"],
+    "scopeRows": 4,
+    "workRows": 3,
+    "workPhotoTiles": 2,
+    "processCards": 4,
+    "combinedHeadingRemoved": true,
+    "scopeKicker": "Section 02 / scope register",
+    "workKicker": "Section 03 / representative work",
+    "linksPreserved": [
+      { "text": "All services", "href": "/services" },
+      { "text": "See all 12 projects", "href": "/projects" }
+    ],
+    "forbiddenStringsFound": []
+  },
+  "breakpoints": [
+    { "width": 320, "overflow": false },
+    { "width": 390, "overflow": false },
+    { "width": 768, "overflow": false },
+    { "width": 860, "overflow": false },
+    { "width": 861, "overflow": false },
+    { "width": 1024, "overflow": false },
+    { "width": 1280, "overflow": false },
+    { "width": 1439, "overflow": false },
+    { "width": 1440, "overflow": false },
+    { "width": 1920, "overflow": false }
+  ],
+  "imageCheck": {
+    "method": "Main tab scrolled to document bottom at desktop width until all lazy images loaded",
+    "images": [
+      "/img/hero-crane-sunset.jpg",
+      "/img/project-cranes.jpg",
+      "/img/project-modern.jpg",
+      "/img/about-worker.jpg"
+    ],
+    "brokenImages": []
+  },
+  "routeChecks": {
+    "widths": [1440, 390],
+    "routes": ["/", "/services", "/projects", "/process", "/safety", "/about", "/contact", "/faq"],
+    "result": "All 16 route/width combinations had one H1 and no horizontal overflow."
+  },
+  "result": "ENH-04 split is verified. Scope and representative work are separate sibling sections with their own headings and preserved copy, links, IDs, truth rule, and responsive behavior. No rendered screenshot sign-off is claimed."
+}

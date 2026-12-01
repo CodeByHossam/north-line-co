@@ -1,0 +1,44 @@
+{
+  "home": {
+    "initial": {
+      "top": 0,
+      "height": 114,
+      "position": "sticky",
+      "scrollY": 0
+    },
+    "scrolled": {
+      "top": 0,
+      "height": 114,
+      "position": "sticky",
+      "scrollY": 900
+    }
+  },
+  "projects": {
+    "initial": {
+      "top": 0,
+      "height": 114,
+      "position": "sticky",
+      "scrollY": 0
+    },
+    "scrolled": {
+      "top": 0,
+      "height": 114,
+      "position": "sticky",
+      "scrollY": 900
+    }
+  },
+  "about": {
+    "initial": {
+      "top": 0,
+      "height": 114,
+      "position": "sticky",
+      "scrollY": 0
+    },
+    "scrolled": {
+      "top": 0,
+      "height": 114,
+      "position": "sticky",
+      "scrollY": 900
+    }
+  }
+}

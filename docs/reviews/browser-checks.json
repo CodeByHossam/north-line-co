@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-30",
+  "server": "http://127.0.0.1:4173/",
+  "runtime": {
+    "node": "v24.19.0",
+    "npm": "11.17.0"
+  },
+  "desktop": {
+    "viewport": "1000x700 in-app Chromium tab",
+    "pages": [
+      {
+        "name": "home",
+        "url": "http://127.0.0.1:4173/",
+        "title": "Northline Build Co. | Construction for the people who use the space",
+        "consoleErrors": [],
+        "h1Count": 1,
+        "landmarks": { "header": 1, "main": 1, "nav": 3, "footer": 1 },
+        "primaryNavLabel": "Primary",
+        "currentPage": "Home",
+        "duplicateIds": [],
+        "imagesWithoutAlt": [],
+        "imagesWithoutDimensions": [],
+        "skipLink": { "text": "Skip to content", "href": "#main", "targetExists": true },
+        "brandText": "N/ NORTHLINE BUILD CO.",
+        "mobileMenuExists": true
+      },
+      {
+        "name": "projects",
+        "url": "http://127.0.0.1:4173/projects.html",
+        "title": "Projects | Northline Build Co.",
+        "consoleErrors": [],
+        "h1Count": 1,
+        "landmarks": { "header": 1, "main": 1, "nav": 3, "footer": 1 },
+        "primaryNavLabel": "Primary",
+        "currentPage": "Projects",
+        "duplicateIds": [],
+        "imagesWithoutAlt": [],
+        "imagesWithoutDimensions": [],
+        "skipLink": { "text": "Skip to content", "href": "#main", "targetExists": true },
+        "brandText": "N/ NORTHLINE BUILD CO.",
+        "mobileMenuExists": true
+      },
+      {
+        "name": "about",
+        "url": "http://127.0.0.1:4173/about.html",
+        "title": "About | Northline Build Co.",
+        "consoleErrors": [],
+        "h1Count": 1,
+        "landmarks": { "header": 1, "main": 1, "nav": 3, "footer": 1 },
+        "primaryNavLabel": "Primary",
+        "currentPage": "About",
+        "duplicateIds": [],
+        "imagesWithoutAlt": [],
+        "imagesWithoutDimensions": [],
+        "skipLink": { "text": "Skip to content", "href": "#main", "targetExists": true },
+        "brandText": "N/ NORTHLINE BUILD CO.",
+        "mobileMenuExists": true
+      }
+    ],
+    "navigationClick": {
+      "from": "http://127.0.0.1:4173/",
+      "clicked": "Primary navigation link: Projects",
+      "result": {
+        "url": "http://127.0.0.1:4173/projects.html",
+        "h1": "Work, shown plainly",
+        "current": "Projects"
+      }
+    },
+    "skipLinkActivation": {
+      "method": "DOM click on .skip-link (harness keyboard press could not be verified)",
+      "focusedElement": { "tag": "A", "text": "Skip to content" },
+      "afterHash": "#main",
+      "afterActive": ""
+    },
+    "focusObservation": {
+      "method": "programmatic focus; :focus-visible is not triggered by programmatic focus",
+      "computedOutlineStyle": "none",
+      "sourceRuleVerifiedByChecker": ":focus-visible",
+      "physicalTabCapture": "not captured — browser.press returned 'Input target changed or could not be verified'"
+    }
+  },
+  "mobile": {
+    "method": "390px iframe of each static page in the in-app browser",
+    "pages": [
+      {
+        "name": "home",
+        "width": 390,
+        "scrollWidth": 375,
+        "h1": "Buildings that earn their place",
+        "current": "Home",
+        "desktopNavDisplay": "none",
+        "mobileMenuDisplay": "block",
+        "duplicateIds": [],
+        "imagesWithoutAlt": []
+      },
+      {
+        "name": "projects",
+        "width": 390,
+        "scrollWidth": 375,
+        "h1": "Work, shown plainly",
+        "current": "Projects",
+        "desktopNavDisplay": "none",
+        "mobileMenuDisplay": "block",
+        "duplicateIds": [],
+        "imagesWithoutAlt": []
+      },
+      {
+        "name": "about",
+        "width": 390,
+        "scrollWidth": 375,
+        "h1": "A worksite culture, not a showroom",
+        "current": "About",
+        "desktopNavDisplay": "none",
+        "mobileMenuDisplay": "block",
+        "duplicateIds": [],
+        "imagesWithoutAlt": []
+      }
+    ],
+    "menuClick": {
+      "control": "DisclosureTriangle 'Menu'",
+      "open": true,
+      "links": [
+        { "text": "Home", "href": "index.html", "display": "flex" },
+        { "text": "Projects", "href": "projects.html", "display": "flex" },
+        { "text": "About", "href": "about.html", "display": "flex" }
+      ]
+    }
+  },
+  "lighthouse": {
+    "runner": "in-app browser Lighthouse",
+    "note": "Only Accessibility, Best Practices, and SEO categories were returned. No performance score is claimed.",
+    "pages": [
+      { "name": "home", "accessibility": 1, "bestPractices": 1, "seo": 1, "failures": [], "json": "docs/reviews/screenshots/lighthouse-home.json" },
+      { "name": "projects", "accessibility": 1, "bestPractices": 1, "seo": 1, "failures": [], "json": "docs/reviews/screenshots/lighthouse-projects.json" },
+      { "name": "about", "accessibility": 1, "bestPractices": 1, "seo": 1, "failures": [], "json": "docs/reviews/screenshots/lighthouse-about.json" }
+    ],
+    "issueFoundAndFixed": {
+      "audit": "label-content-name-mismatch",
+      "element": "body > header#top > div.wrap > a.brand",
+      "before": "aria-label='N/ NORTHLINE BUILD CO., home' with visible text 'N/ NORTHLINE BUILD CO.' did not include the visible text in the accessible name after normalization",
+      "fix": "removed the conflicting aria-label and made the visible wordmark text uppercase",
+      "after": "failures: [] on all three pages"
+    }
+  },
+  "screenshots": [
+    "docs/reviews/screenshots/home-desktop-viewport.png",
+    "docs/reviews/screenshots/home-desktop-full.png",
+    "docs/reviews/screenshots/home-mobile-390.png",
+    "docs/reviews/screenshots/home-mobile-full.png"
+  ]
+}

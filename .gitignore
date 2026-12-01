@@ -1,0 +1,67 @@
+# Project .gitignore — seeded by setup.ps1 only when absent.
+# Rename this file to `.gitignore` in the project root.
+# If it already exists, setup.ps1 leaves it untouched.
+
+# Disposable factory — copied in once by setup.ps1 and never modified afterwards.
+# It is not project source; do not commit it to the owner project.
+/static-web-ai-base/
+
+# Project memory and docs are owner-owned and tracked; do NOT ignore them:
+#   ai-base/FILE_MAP.md, PROJECT_MAP.md, PROJECT_PLAN.md,
+#   SESSION_END_STATE.md, USER_DEFAULTS.md, user_defualt_assets/
+#   docs/INDEX.md, README.md, USER_STORIES.md, planning/, ui-ux/, reviews/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+/dist/
+/build/
+/out/
+*.tsbuildinfo
+
+# Testing
+coverage/
+.nyc_output/
+
+# Environment / Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Caches
+.cache/
+.cache-loader/
+.tmp/
+.eslintcache
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs / Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

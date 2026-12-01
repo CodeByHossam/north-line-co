@@ -1,0 +1,1435 @@
+{
+  "http": {
+    "/": 200,
+    "/services": 200,
+    "/projects": 200,
+    "/process": 200,
+    "/safety": 200,
+    "/about": 200,
+    "/contact": 200,
+    "/faq": 200,
+    "/sitemap.xml": 200,
+    "/robots.txt": 200,
+    "/favicon.svg": 200,
+    "/docs/IMAGE-CREDITS.md": 200
+  },
+  "viewports": {
+    "desktop-1440": {
+      "/": {
+        "initial": {
+          "title": "Construction for the people who use the space",
+          "h1Count": 1,
+          "h1": "Buildings that earn their place",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": 900,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Home",
+          "canonical": "http://127.0.0.1:4173",
+          "description": "Northline Build Co. is a Melaka-based construction firm specialising in civic, workplace, and waterfront structures, with 12 representative entries across Malaysia and Taiwan.",
+          "ogTitle": "Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/services": {
+        "initial": {
+          "title": "Services | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "What we take on",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Services",
+          "canonical": "http://127.0.0.1:4173/services",
+          "description": "Site preparation, structure and envelope, interior build-out, and inspection support for civic, workplace, and waterfront structures.",
+          "ogTitle": "Services | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/projects": {
+        "initial": {
+          "title": "Projects | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Work, shown plainly",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Projects",
+          "canonical": "http://127.0.0.1:4173/projects",
+          "description": "Twelve representative construction entries across Malaysia and Taiwan, shown as scopes, constraints, and handover records rather than verified client histories.",
+          "ogTitle": "Projects | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 6,
+          "taiwanCards": 6,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/process": {
+        "initial": {
+          "title": "Process | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A build runs in four stages",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Process",
+          "canonical": "http://127.0.0.1:4173/process",
+          "description": "Look, plan, build, and hand over: the four delivery stages Northline uses to keep scope, decisions, and records visible.",
+          "ogTitle": "Process | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/safety": {
+        "initial": {
+          "title": "Safety & Quality | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Safety is how the site is run",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Safety & Quality",
+          "canonical": "http://127.0.0.1:4173/safety",
+          "description": "How Northline describes site controls, pre-start checks, and records without claiming unverified certifications or statistics.",
+          "ogTitle": "Safety & Quality | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/about": {
+        "initial": {
+          "title": "About | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A worksite culture, not a showroom",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "About",
+          "canonical": "http://127.0.0.1:4173/about",
+          "description": "How Northline Build Co. approaches site work, decisions, documentation, and handover, with the owner-supplied company details published in full.",
+          "ogTitle": "About | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/contact": {
+        "initial": {
+          "title": "Contact | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Contact and company details",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Contact",
+          "canonical": "http://127.0.0.1:4173/contact",
+          "description": "Owner-supplied company details for Northline Build Co., including address, registration, service area, website, and business hours.",
+          "ogTitle": "Contact | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/faq": {
+        "initial": {
+          "title": "FAQ | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Questions before the first brief",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "FAQ",
+          "canonical": "http://127.0.0.1:4173/faq",
+          "description": "Answers about Northline's scope, service area, project records, change control, handover, photography, and contact status.",
+          "ogTitle": "FAQ | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 10
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      }
+    },
+    "tablet-1024": {
+      "/": {
+        "initial": {
+          "title": "Construction for the people who use the space",
+          "h1Count": 1,
+          "h1": "Buildings that earn their place",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": 768,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Home",
+          "canonical": "http://127.0.0.1:4173",
+          "description": "Northline Build Co. is a Melaka-based construction firm specialising in civic, workplace, and waterfront structures, with 12 representative entries across Malaysia and Taiwan.",
+          "ogTitle": "Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/services": {
+        "initial": {
+          "title": "Services | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "What we take on",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Services",
+          "canonical": "http://127.0.0.1:4173/services",
+          "description": "Site preparation, structure and envelope, interior build-out, and inspection support for civic, workplace, and waterfront structures.",
+          "ogTitle": "Services | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/projects": {
+        "initial": {
+          "title": "Projects | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Work, shown plainly",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Projects",
+          "canonical": "http://127.0.0.1:4173/projects",
+          "description": "Twelve representative construction entries across Malaysia and Taiwan, shown as scopes, constraints, and handover records rather than verified client histories.",
+          "ogTitle": "Projects | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 6,
+          "taiwanCards": 6,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/process": {
+        "initial": {
+          "title": "Process | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A build runs in four stages",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Process",
+          "canonical": "http://127.0.0.1:4173/process",
+          "description": "Look, plan, build, and hand over: the four delivery stages Northline uses to keep scope, decisions, and records visible.",
+          "ogTitle": "Process | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/safety": {
+        "initial": {
+          "title": "Safety & Quality | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Safety is how the site is run",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Safety & Quality",
+          "canonical": "http://127.0.0.1:4173/safety",
+          "description": "How Northline describes site controls, pre-start checks, and records without claiming unverified certifications or statistics.",
+          "ogTitle": "Safety & Quality | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/about": {
+        "initial": {
+          "title": "About | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A worksite culture, not a showroom",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "About",
+          "canonical": "http://127.0.0.1:4173/about",
+          "description": "How Northline Build Co. approaches site work, decisions, documentation, and handover, with the owner-supplied company details published in full.",
+          "ogTitle": "About | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/contact": {
+        "initial": {
+          "title": "Contact | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Contact and company details",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Contact",
+          "canonical": "http://127.0.0.1:4173/contact",
+          "description": "Owner-supplied company details for Northline Build Co., including address, registration, service area, website, and business hours.",
+          "ogTitle": "Contact | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/faq": {
+        "initial": {
+          "title": "FAQ | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Questions before the first brief",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "FAQ",
+          "canonical": "http://127.0.0.1:4173/faq",
+          "description": "Answers about Northline's scope, service area, project records, change control, handover, photography, and contact status.",
+          "ogTitle": "FAQ | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 10
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      }
+    },
+    "md-768": {
+      "/": {
+        "initial": {
+          "title": "Construction for the people who use the space",
+          "h1Count": 1,
+          "h1": "Buildings that earn their place",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": 660,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Home",
+          "canonical": "http://127.0.0.1:4173",
+          "description": "Northline Build Co. is a Melaka-based construction firm specialising in civic, workplace, and waterfront structures, with 12 representative entries across Malaysia and Taiwan.",
+          "ogTitle": "Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/services": {
+        "initial": {
+          "title": "Services | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "What we take on",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Services",
+          "canonical": "http://127.0.0.1:4173/services",
+          "description": "Site preparation, structure and envelope, interior build-out, and inspection support for civic, workplace, and waterfront structures.",
+          "ogTitle": "Services | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/projects": {
+        "initial": {
+          "title": "Projects | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Work, shown plainly",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Projects",
+          "canonical": "http://127.0.0.1:4173/projects",
+          "description": "Twelve representative construction entries across Malaysia and Taiwan, shown as scopes, constraints, and handover records rather than verified client histories.",
+          "ogTitle": "Projects | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 6,
+          "taiwanCards": 6,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/process": {
+        "initial": {
+          "title": "Process | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A build runs in four stages",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Process",
+          "canonical": "http://127.0.0.1:4173/process",
+          "description": "Look, plan, build, and hand over: the four delivery stages Northline uses to keep scope, decisions, and records visible.",
+          "ogTitle": "Process | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/safety": {
+        "initial": {
+          "title": "Safety & Quality | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Safety is how the site is run",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Safety & Quality",
+          "canonical": "http://127.0.0.1:4173/safety",
+          "description": "How Northline describes site controls, pre-start checks, and records without claiming unverified certifications or statistics.",
+          "ogTitle": "Safety & Quality | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/about": {
+        "initial": {
+          "title": "About | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A worksite culture, not a showroom",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "About",
+          "canonical": "http://127.0.0.1:4173/about",
+          "description": "How Northline Build Co. approaches site work, decisions, documentation, and handover, with the owner-supplied company details published in full.",
+          "ogTitle": "About | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/contact": {
+        "initial": {
+          "title": "Contact | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Contact and company details",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Contact",
+          "canonical": "http://127.0.0.1:4173/contact",
+          "description": "Owner-supplied company details for Northline Build Co., including address, registration, service area, website, and business hours.",
+          "ogTitle": "Contact | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/faq": {
+        "initial": {
+          "title": "FAQ | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Questions before the first brief",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "FAQ",
+          "canonical": "http://127.0.0.1:4173/faq",
+          "description": "Answers about Northline's scope, service area, project records, change control, handover, photography, and contact status.",
+          "ogTitle": "FAQ | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 10
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      }
+    },
+    "mobile-390": {
+      "/": {
+        "initial": {
+          "title": "Construction for the people who use the space",
+          "h1Count": 1,
+          "h1": "Buildings that earn their place",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": 942,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Home",
+          "canonical": "http://127.0.0.1:4173",
+          "description": "Northline Build Co. is a Melaka-based construction firm specialising in civic, workplace, and waterfront structures, with 12 representative entries across Malaysia and Taiwan.",
+          "ogTitle": "Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/services": {
+        "initial": {
+          "title": "Services | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "What we take on",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Services",
+          "canonical": "http://127.0.0.1:4173/services",
+          "description": "Site preparation, structure and envelope, interior build-out, and inspection support for civic, workplace, and waterfront structures.",
+          "ogTitle": "Services | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/projects": {
+        "initial": {
+          "title": "Projects | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Work, shown plainly",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Projects",
+          "canonical": "http://127.0.0.1:4173/projects",
+          "description": "Twelve representative construction entries across Malaysia and Taiwan, shown as scopes, constraints, and handover records rather than verified client histories.",
+          "ogTitle": "Projects | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 6,
+          "taiwanCards": 6,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/process": {
+        "initial": {
+          "title": "Process | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A build runs in four stages",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Process",
+          "canonical": "http://127.0.0.1:4173/process",
+          "description": "Look, plan, build, and hand over: the four delivery stages Northline uses to keep scope, decisions, and records visible.",
+          "ogTitle": "Process | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 303,
+          "headerTop": -303,
+          "headerPosition": "static"
+        }
+      },
+      "/safety": {
+        "initial": {
+          "title": "Safety & Quality | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Safety is how the site is run",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Safety & Quality",
+          "canonical": "http://127.0.0.1:4173/safety",
+          "description": "How Northline describes site controls, pre-start checks, and records without claiming unverified certifications or statistics.",
+          "ogTitle": "Safety & Quality | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/about": {
+        "initial": {
+          "title": "About | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "A worksite culture, not a showroom",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "About",
+          "canonical": "http://127.0.0.1:4173/about",
+          "description": "How Northline Build Co. approaches site work, decisions, documentation, and handover, with the owner-supplied company details published in full.",
+          "ogTitle": "About | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/contact": {
+        "initial": {
+          "title": "Contact | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Contact and company details",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "Contact",
+          "canonical": "http://127.0.0.1:4173/contact",
+          "description": "Owner-supplied company details for Northline Build Co., including address, registration, service area, website, and business hours.",
+          "ogTitle": "Contact | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 1
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      },
+      "/faq": {
+        "initial": {
+          "title": "FAQ | Northline Build Co.",
+          "h1Count": 1,
+          "h1": "Questions before the first brief",
+          "overflow": false,
+          "headerPosition": "static",
+          "headerHeight": 114,
+          "headerTop": 0,
+          "headerPlusHero": null,
+          "primaryNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "headerContactLinks": 2,
+          "mobileNavLinks": [
+            "Home",
+            "Services",
+            "Projects",
+            "Process",
+            "About",
+            "Contact"
+          ],
+          "current": "FAQ",
+          "canonical": "http://127.0.0.1:4173/faq",
+          "description": "Answers about Northline's scope, service area, project records, change control, handover, photography, and contact status.",
+          "ogTitle": "FAQ | Northline Build Co.",
+          "twitterCard": "summary_large_image",
+          "contactLinks": 0,
+          "selectedCards": 0,
+          "malaysiaCards": 0,
+          "taiwanCards": 0,
+          "faqDetails": 10
+        },
+        "scrolled": {
+          "scrollY": 184,
+          "headerTop": -184,
+          "headerPosition": "static"
+        }
+      }
+    }
+  },
+  "browserErrors": []
+}

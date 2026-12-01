@@ -1,0 +1,22 @@
+Generated: 2026-11-30 13:22:31
+Command: powershell -NoProfile -ExecutionPolicy Bypass -File
+  C:\Users\dell\Desktop\USB\Vibe_Coding\Vibe-Coding-AI-MERN\static-web-ai-base\tools\upgrade.ps1
+  -Target C:\Users\dell\Desktop\USB\Creaova-Projects\Northline-Build-Co -Apply
+
+Root production state (reported, never touched): 13 path(s) present
+No root ai-base/, docs/, or config file is copied, backed up, or deleted by this script.
+
+Factory comparison:
+  up to date : 1841
+  outdated   : 10
+  missing    : 6
+  project-added factory files (kept, never deleted): 10248
+
+Backed up 10 replaced factory file(s) to:
+C:\Users\dell\Desktop\USB\Creaova-Projects\Northline-Build-Co\.static-web-ai-base-backup-20261130-132231
+Upgraded 16 file(s) in static-web-ai-base/
+Root production memory, docs, and config were not touched.
+
+Result: the deployed factory now matches the current source toolkit. The hidden backup
+and all project-added factory files were kept; no production memory or generated doc
+was replaced by the upgrade.

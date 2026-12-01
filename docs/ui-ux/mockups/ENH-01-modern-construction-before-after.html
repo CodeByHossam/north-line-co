@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ENH-01 before-and-after visual mockup for Northline Build Co. This is a mockup, not the production build.">
+    <title>ENH-01 Mockup — Northline Build Co.</title>
+    <style>
+      @font-face {
+        font-family: "Barlow Condensed";
+        src: url("../../../public/fonts/barlow-condensed-600.woff2") format("woff2");
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Source Sans 3";
+        src: url("../../../public/fonts/source-sans-3-latin.woff2") format("woff2");
+        font-weight: 400 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        color-scheme: light;
+        --surface: #f4f2ec;
+        --surface-raised: #fffdf8;
+        --surface-tint: #e6e2d6;
+        --surface-muted: #6a6a60;
+        --surface-muted-tint: #5c5c53;
+        --surface-line: #c4c8c0;
+        --surface-ink: #262521;
+        --surface-deep: #111111;
+        --block: #0b2545;
+        --block-raised: #173457;
+        --block-deep: #06162b;
+        --block-ink: #f6f3ea;
+        --block-muted: #c6d0da;
+        --action: #e85d04;
+        --action-hover: #f47c2a;
+        --action-ink: #111111;
+        --page-width: 1320px;
+        --ease-crisp: cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: var(--surface-tint);
+        color: var(--surface-ink);
+        font: 400 16px/1.6 "Source Sans 3", "Segoe UI", sans-serif;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--action);
+        outline-offset: 3px;
+      }
+
+      ::selection {
+        background: var(--action);
+        color: var(--action-ink);
+      }
+
+      .page-shell {
+        width: min(calc(100% - 40px), var(--page-width));
+        margin-inline: auto;
+      }
+
+      .mockup-banner {
+        background: var(--block-deep);
+        color: var(--block-ink);
+        font-size: 0.8rem;
+        letter-spacing: 0.08em;
+        text-align: center;
+        text-transform: uppercase;
+        padding: 0.7rem 1rem;
+      }
+
+      .mockup-banner strong {
+        color: var(--action);
+        font-weight: 700;
+      }
+
+      .intro {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: end;
+        gap: 2rem;
+        padding-block: 2.5rem 1.75rem;
+      }
+
+      .intro h1 {
+        max-width: 15ch;
+        margin: 0;
+        color: var(--block-deep);
+        font: 600 clamp(2.4rem, 5vw, 4.5rem) / 0.98 "Barlow Condensed", "Arial Narrow", sans-serif;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      .intro p {
+        max-width: 38ch;
+        margin: 0;
+        color: var(--surface-muted);
+      }
+
+      .palette {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        padding: 0 0 1.5rem;
+      }
+
+      .swatch {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-height: 2rem;
+        padding: 0.25rem 0.6rem 0.25rem 0.35rem;
+        border: 1px solid var(--surface-line);
+        border-radius: 999px;
+        background: var(--surface-raised);
+        color: var(--surface-ink);
+        font-size: 0.75rem;
+      }
+
+      .swatch i {
+        width: 1.1rem;
+        height: 1.1rem;
+        border: 1px solid rgb(0 0 0 / 12%);
+        border-radius: 50%;
+        background: var(--swatch);
+      }
+
+      .comparison {
+        display: grid;
+        grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+        align-items: start;
+        gap: 1.25rem;
+        padding-bottom: 4rem;
+      }
+
+      .preview {
+        min-width: 0;
+        overflow: hidden;
+        border: 1px solid var(--surface-line);
+        border-radius: 12px;
+        background: var(--surface-raised);
+      }
+
+      .preview-label {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        min-height: 3.5rem;
+        padding: 0.75rem 1rem;
+        border-bottom: 1px solid var(--surface-line);
+        background: var(--surface-raised);
+      }
+
+      .preview-label h2 {
+        margin: 0;
+        color: var(--block-deep);
+        font-size: 0.95rem;
+        font-weight: 700;
+      }
+
+      .preview-label span {
+        color: var(--surface-muted);
+        font-size: 0.75rem;
+      }
+
+      .mini-site {
+        overflow: hidden;
+        background: var(--surface);
+      }
+
+      .mini-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        min-height: 3.75rem;
+        padding: 0.6rem 1rem;
+        border-bottom: 1px solid var(--surface-line);
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        color: var(--block-deep);
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 1.8rem;
+        height: 1.8rem;
+        place-items: center;
+        background: var(--block);
+        color: var(--block-ink);
+        font: 600 0.9rem/1 "Barlow Condensed", "Arial Narrow", sans-serif;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: clamp(0.55rem, 1.4vw, 1.25rem);
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--surface-ink);
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-decoration: none;
+        text-underline-offset: 0.3em;
+      }
+
+      .nav-links a:hover {
+        text-decoration: underline;
+      }
+
+      .mobile-menu {
+        display: none;
+        color: var(--block);
+      }
+
+      .mobile-menu summary {
+        cursor: pointer;
+        font-size: 0.75rem;
+        font-weight: 700;
+        list-style: none;
+      }
+
+      .mobile-menu summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .mobile-menu nav {
+        position: absolute;
+        z-index: 2;
+        right: 1rem;
+        display: grid;
+        gap: 0.75rem;
+        min-width: 10rem;
+        padding: 1rem;
+        border: 1px solid var(--block-raised);
+        border-radius: 6px;
+        background: var(--block-deep);
+        color: var(--block-ink);
+      }
+
+      .mobile-menu nav a {
+        color: inherit;
+        font-size: 0.85rem;
+        text-decoration: none;
+      }
+
+      .before-hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        background: var(--block-deep);
+        color: var(--block-ink);
+      }
+
+      .before-copy {
+        padding: clamp(1.25rem, 3vw, 2rem);
+      }
+
+      .before-copy h3,
+      .after-copy h3 {
+        max-width: 11ch;
+        margin: 0;
+        font: 600 clamp(2rem, 3.2vw, 3rem) / 0.98 "Barlow Condensed", "Arial Narrow", sans-serif;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      .before-copy p,
+      .after-copy p {
+        max-width: 42ch;
+        margin: 1rem 0 0;
+        color: var(--block-muted);
+        font-size: 0.9rem;
+      }
+
+      .mini-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin-top: 1.25rem;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 2.75rem;
+        padding: 0.6rem 1rem;
+        border: 1px solid var(--action);
+        border-radius: 4px;
+        background: var(--action);
+        color: var(--action-ink);
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-decoration: none;
+        transition: background-color 180ms var(--ease-crisp), transform 180ms var(--ease-crisp);
+      }
+
+      .button:hover {
+        background: var(--action-hover);
+        border-color: var(--action-hover);
+      }
+
+      .button:active {
+        transform: translateY(1px);
+      }
+
+      .button-secondary {
+        border-color: var(--block-muted);
+        background: transparent;
+        color: var(--block-ink);
+      }
+
+      .button-secondary:hover {
+        border-color: var(--block-ink);
+        background: var(--block-raised);
+      }
+
+      .before-image {
+        min-height: 18rem;
+        aspect-ratio: 1.25;
+      }
+
+      .after-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1.03fr) minmax(0, 0.97fr);
+        align-items: center;
+        gap: clamp(1rem, 2.2vw, 2rem);
+        padding: clamp(1.25rem, 3vw, 2rem);
+        background: var(--surface);
+      }
+
+      .after-copy {
+        padding-block: 0.5rem;
+      }
+
+      .after-copy h3 {
+        color: var(--block-deep);
+      }
+
+      .after-copy p {
+        color: var(--surface-muted);
+      }
+
+      .after-copy .button-secondary {
+        border-color: var(--block);
+        color: var(--block);
+      }
+
+      .after-copy .button-secondary:hover {
+        background: var(--block);
+        color: var(--block-ink);
+      }
+
+      .after-image {
+        min-height: 0;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        border-radius: 8px;
+        background: var(--block-deep);
+      }
+
+      .after-image img {
+        transition: transform 500ms var(--ease-crisp);
+      }
+
+      .after-image:hover img {
+        transform: scale(1.02);
+      }
+
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.5rem;
+        padding: 0 1.25rem 1.25rem;
+        background: var(--surface);
+        color: var(--surface-muted);
+        font-size: 0.75rem;
+      }
+
+      .hero-meta strong {
+        color: var(--block);
+        font-weight: 700;
+      }
+
+      .mockup-note {
+        margin: 0;
+        padding: 0.75rem 1rem;
+        border-top: 1px solid var(--surface-line);
+        color: var(--surface-muted);
+        font-size: 0.75rem;
+      }
+
+      .after-system {
+        padding-block: 1rem 5rem;
+      }
+
+      .section-heading {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.65fr);
+        align-items: end;
+        gap: 2rem;
+        margin-bottom: 2.5rem;
+      }
+
+      .section-heading h2 {
+        max-width: 13ch;
+        margin: 0;
+        color: var(--block-deep);
+        font: 600 clamp(2.2rem, 4.5vw, 4rem) / 1 "Barlow Condensed", "Arial Narrow", sans-serif;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      .section-heading p {
+        max-width: 48ch;
+        margin: 0;
+        color: var(--surface-muted);
+      }
+
+      .work-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(17rem, 0.85fr);
+        gap: clamp(2rem, 5vw, 5rem);
+        align-items: start;
+        padding-block: 2.5rem;
+        border-top: 1px solid var(--surface-line);
+      }
+
+      .service-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .service-section-title {
+        margin: 0 0 1rem;
+        color: var(--block-deep);
+        font: 600 clamp(1.8rem, 3vw, 2.5rem) / 1 "Barlow Condensed", "Arial Narrow", sans-serif;
+        letter-spacing: -0.02em;
+      }
+
+      .service-list li {
+        display: grid;
+        grid-template-columns: minmax(9rem, 0.8fr) minmax(0, 1.2fr);
+        gap: 1.5rem;
+        padding-block: 1.15rem;
+        border-bottom: 1px solid var(--surface-line);
+      }
+
+      .service-list h3 {
+        margin: 0;
+        color: var(--block);
+        font-size: 1.15rem;
+        line-height: 1.25;
+      }
+
+      .service-list p {
+        margin: 0;
+        color: var(--surface-muted);
+        font-size: 0.9rem;
+      }
+
+      .work-aside h3 {
+        margin: 0 0 0.8rem;
+        color: var(--block);
+        font-size: 1.2rem;
+      }
+
+      .work-aside p {
+        margin: 0;
+        color: var(--surface-muted);
+      }
+
+      .photo-pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.6rem;
+        margin-top: 1.5rem;
+      }
+
+      .photo-pair img {
+        aspect-ratio: 4 / 3;
+        border-radius: 6px;
+      }
+
+      .statement {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 2rem;
+        align-items: center;
+        padding: clamp(2rem, 5vw, 4rem);
+        border-radius: 12px;
+        background: var(--block);
+        color: var(--block-ink);
+      }
+
+      .statement h2 {
+        max-width: 11ch;
+        margin: 0;
+        font: 600 clamp(2rem, 4vw, 3.5rem) / 1 "Barlow Condensed", "Arial Narrow", sans-serif;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      .statement p {
+        max-width: 48ch;
+        margin: 0;
+        color: var(--block-muted);
+        font-size: 1.05rem;
+      }
+
+      .process-list {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.25rem;
+        margin: 2rem 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .process-list li {
+        padding-top: 0.85rem;
+        border-top: 2px solid var(--block-raised);
+      }
+
+      .process-list h3 {
+        margin: 0;
+        color: var(--block-ink);
+        font-size: 1rem;
+      }
+
+      .process-list p {
+        margin: 0.4rem 0 0;
+        color: var(--block-muted);
+        font-size: 0.85rem;
+      }
+
+      .footer-preview {
+        display: flex;
+        justify-content: space-between;
+        gap: 2rem;
+        padding-block: 2rem;
+        color: var(--surface-muted);
+        font-size: 0.8rem;
+      }
+
+      .footer-preview strong {
+        color: var(--block);
+      }
+
+      @media (max-width: 1100px) {
+        .nav-links {
+          gap: 0.55rem;
+        }
+
+        .nav-links a {
+          font-size: 0.65rem;
+        }
+      }
+
+      @media (max-width: 860px) {
+        .page-shell {
+          width: min(calc(100% - 32px), var(--page-width));
+        }
+
+        .intro {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+        }
+
+        .comparison {
+          grid-template-columns: 1fr;
+        }
+
+        .after-hero {
+          grid-template-columns: 1fr;
+        }
+
+        .after-image {
+          min-height: 0;
+          aspect-ratio: 16 / 9;
+        }
+
+        .section-heading,
+        .work-layout {
+          grid-template-columns: 1fr;
+        }
+
+        .statement {
+          grid-template-columns: 1fr;
+        }
+
+        .process-list {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 600px) {
+        .page-shell {
+          width: min(calc(100% - 24px), var(--page-width));
+        }
+
+        .mockup-banner {
+          font-size: 0.68rem;
+        }
+
+        .intro {
+          padding-top: 1.5rem;
+        }
+
+        .intro h1 {
+          font-size: clamp(2.4rem, 12vw, 3.25rem);
+        }
+
+        .preview-label {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 0.15rem;
+        }
+
+        .mini-nav {
+          min-height: 3.25rem;
+        }
+
+        .mini-nav nav .nav-links {
+          display: none;
+        }
+
+        .mobile-menu {
+          position: relative;
+          display: block;
+        }
+
+        .before-image {
+          min-height: 0;
+          aspect-ratio: 4 / 3;
+        }
+
+        .service-list li {
+          grid-template-columns: 1fr;
+          gap: 0.4rem;
+        }
+
+        .photo-pair {
+          gap: 0.4rem;
+        }
+
+        .process-list {
+          grid-template-columns: 1fr 1fr;
+          gap: 1rem;
+        }
+
+        .footer-preview {
+          flex-direction: column;
+          gap: 0.5rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="mockup-banner">
+      <strong>Mockup — not the build</strong> · ENH-01 · D1B3 color palette retained
+    </div>
+
+    <main>
+      <div class="page-shell">
+        <header class="intro">
+          <h1>Northline Build Co.</h1>
+          <p>Before-and-after layout study for a modern construction-company site. Existing company copy and licensed stand-in photography are used for review.</p>
+        </header>
+
+        <div class="palette" aria-label="Approved D1B3 color palette">
+          <span class="swatch"><i style="--swatch:#f4f2ec"></i>Concrete · #f4f2ec</span>
+          <span class="swatch"><i style="--swatch:#0b2545"></i>Navy · #0b2545</span>
+          <span class="swatch"><i style="--swatch:#e85d04"></i>Action · #e85d04</span>
+          <span class="swatch"><i style="--swatch:#e6e2d6"></i>Tint · #e6e2d6</span>
+        </div>
+
+        <section class="comparison" aria-label="Current and proposed home hero comparison">
+          <article class="preview" aria-labelledby="before-title">
+            <header class="preview-label">
+              <h2 id="before-title">Before · current arrangement</h2>
+              <span>Text and image stack at desktop width</span>
+            </header>
+            <div class="mini-site">
+              <div class="mini-nav">
+                <a class="brand" href="#before-title">
+                  <span class="brand-mark" aria-hidden="true">N/</span>
+                  <span>NORTHLINE BUILD CO.</span>
+                </a>
+                <span class="nav-links" aria-hidden="true">Services · Projects · About · Contact</span>
+              </div>
+              <section class="before-hero">
+                <div class="before-copy">
+                  <h3>Buildings that earn their place</h3>
+                  <p>Northline plans, builds, and hands over civic, workplace, and waterfront spaces. The work is measured in safe sites, clear decisions, and rooms that work on day one.</p>
+                  <div class="mini-actions">
+                    <a class="button" href="#after-title">See the work</a>
+                    <a class="button button-secondary" href="#process-preview">How we work</a>
+                  </div>
+                </div>
+                <div class="before-image">
+                  <img src="../../../public/img/hero-crane-sunset.jpg" alt="A tower crane silhouetted against an orange evening sky">
+                </div>
+              </section>
+              <p class="mockup-note">At 1440px, the current home section measures 1720px; the image begins well below the copy.</p>
+            </div>
+          </article>
+
+          <article class="preview" aria-labelledby="after-title">
+            <header class="preview-label">
+              <h2 id="after-title">After · proposed modern layout</h2>
+              <span>Balanced photo and copy; same palette</span>
+            </header>
+            <div class="mini-site">
+              <div class="mini-nav">
+                <a class="brand" href="#after-title">
+                  <span class="brand-mark" aria-hidden="true">N/</span>
+                  <span>NORTHLINE BUILD CO.</span>
+                </a>
+                <nav aria-label="Mockup navigation">
+                  <ul class="nav-links">
+                    <li><a href="#services-preview">Services</a></li>
+                    <li><a href="#work-preview">Projects</a></li>
+                    <li><a href="#process-preview">Process</a></li>
+                    <li><a href="#footer-preview">Contact</a></li>
+                  </ul>
+                </nav>
+                <details class="mobile-menu">
+                  <summary>Menu</summary>
+                  <nav aria-label="Mobile mockup navigation">
+                    <a href="#services-preview">Services</a>
+                    <a href="#work-preview">Projects</a>
+                    <a href="#process-preview">Process</a>
+                    <a href="#footer-preview">Contact</a>
+                  </nav>
+                </details>
+              </div>
+              <section class="after-hero">
+                <div class="after-copy">
+                  <h3>Buildings that earn their place</h3>
+                  <p>Northline plans, builds, and hands over civic, workplace, and waterfront spaces. The work is measured in safe sites, clear decisions, and rooms that work on day one.</p>
+                  <div class="mini-actions">
+                    <a class="button" href="#work-preview">See the work</a>
+                    <a class="button button-secondary" href="#process-preview">How we work</a>
+                  </div>
+                </div>
+                <div class="after-image">
+                  <img src="../../../public/img/hero-crane-sunset.jpg" alt="A tower crane silhouetted against an orange evening sky">
+                </div>
+              </section>
+              <div class="hero-meta">
+                <span><strong>Region</strong> · Melaka &amp; South</span>
+                <span><strong>Focus</strong> · Civic &amp; workplace</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="after-system" aria-labelledby="system-title">
+          <header class="section-heading">
+            <h2 id="system-title">A clearer rhythm across the site</h2>
+            <p>Open layouts, direct service rows, real site photography, and calm navigation carry the same color system across the routes.</p>
+          </header>
+
+          <div class="work-layout">
+            <section id="services-preview" aria-labelledby="services-title">
+              <h2 class="service-section-title" id="services-title">What the work covers</h2>
+              <ul class="service-list">
+                <li>
+                  <h3>Site preparation</h3>
+                  <p>Survey, access, temporary services, and protection of what stays.</p>
+                </li>
+                <li>
+                  <h3>Structure and envelope</h3>
+                  <p>Frame, slab, facade, and the details that keep water out.</p>
+                </li>
+                <li>
+                  <h3>Interior build-out</h3>
+                  <p>Partitions, services, finishes, and fixtures in a usable order.</p>
+                </li>
+                <li>
+                  <h3>Inspection support</h3>
+                  <p>Checklists, certificates, and snagging records gathered as work closes out.</p>
+                </li>
+              </ul>
+            </section>
+
+            <aside class="work-aside" id="work-preview" aria-labelledby="work-title">
+              <h3 id="work-title">Selected work</h3>
+              <p>Three representative scopes from the 12-entry Malaysia and Taiwan register. Details remain pending until verified records are supplied.</p>
+              <div class="photo-pair">
+                <img src="../../../public/img/project-cranes.jpg" alt="Cranes and earthworks across a waterfront site" loading="lazy">
+                <img src="../../../public/img/project-modern.jpg" alt="A modern building under construction with exposed concrete" loading="lazy">
+              </div>
+              <ul class="service-list">
+                <li>
+                  <h3>Waterfront structures</h3>
+                  <p>Representative scope · Civic</p>
+                </li>
+                <li>
+                  <h3>Adaptive reuse</h3>
+                  <p>Representative scope · Workplace</p>
+                </li>
+              </ul>
+            </aside>
+          </div>
+
+          <section class="statement" id="process-preview" aria-labelledby="statement-title">
+            <h2 id="statement-title">Clear scope. Visible progress. No theatre.</h2>
+            <div>
+              <p>Every week has a short written record: what was finished, what moved, what is blocked, and who decides next.</p>
+              <ol class="process-list">
+                <li>
+                  <h3>Look</h3>
+                  <p>Walk the site, read the drawings, and write down the constraints.</p>
+                </li>
+                <li>
+                  <h3>Plan</h3>
+                  <p>Agree scope, programme, access, and decision points in one document.</p>
+                </li>
+                <li>
+                  <h3>Build</h3>
+                  <p>Short work packages and visible progress records.</p>
+                </li>
+                <li>
+                  <h3>Hand over</h3>
+                  <p>Snagging, documentation, and a walkthrough that leaves nothing unexplained.</p>
+                </li>
+              </ol>
+            </div>
+          </section>
+
+          <footer class="footer-preview" id="footer-preview">
+            <strong>NORTHLINE BUILD CO.</strong>
+            <span>Mockup only · Existing project copy · Licensed stand-in photography</span>
+          </footer>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

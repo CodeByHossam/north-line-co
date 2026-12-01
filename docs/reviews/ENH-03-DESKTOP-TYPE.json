@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "scope": "Home desktop typography only, approved via owner selection of Enlarge desktop typography",
+  "build": "npm run verify: typecheck/build clean; 333 static checks passed / 0 failed",
+  "method": "Built export served at http://127.0.0.1:4173/; same-origin iframes emulated viewport widths. Browser console errors: 0.",
+  "breakpoints": [
+    { "width": 320, "overflow": false, "h1": "36px", "heroLead": "16px", "sectionHeadings": ["33.6px", "33.6px", "33.6px"], "cultureLead": "16px", "heroPadding": "48px" },
+    { "width": 390, "overflow": false, "h1": "36px", "heroLead": "16px", "sectionHeadings": ["33.6px", "33.6px", "33.6px"], "cultureLead": "16px", "heroPadding": "48px" },
+    { "width": 768, "overflow": false, "h1": "36px", "heroLead": "16px", "sectionHeadings": ["35.328px", "35.328px", "35.328px"], "cultureLead": "16px", "heroPadding": "48px" },
+    { "width": 860, "overflow": false, "h1": "37.84px", "heroLead": "16px", "sectionHeadings": ["39.56px", "39.56px", "39.56px"], "cultureLead": "16px", "heroPadding": "48px" },
+    { "width": 861, "overflow": false, "h1": "37.8987px", "heroLead": "16px", "sectionHeadings": ["39.6213px", "39.6213px", "39.6213px"], "cultureLead": "16px", "heroPadding": "48px" },
+    { "width": 1280, "overflow": false, "h1": "44px", "heroLead": "16px", "sectionHeadings": ["57.6px", "57.6px", "57.6px"], "cultureLead": "16px", "heroPadding": "64px" },
+    { "width": 1439, "overflow": false, "h1": "44px", "heroLead": "16px", "sectionHeadings": ["57.6px", "57.6px", "57.6px"], "cultureLead": "16px", "heroPadding": "64px" },
+    { "width": 1440, "overflow": false, "h1": "64px", "heroLead": "18px", "sectionHeadings": ["60px", "60px", "60px"], "cultureLead": "18px", "heroPadding": "80px" },
+    { "width": 1920, "overflow": false, "h1": "64px", "heroLead": "18px", "sectionHeadings": ["60px", "60px", "60px"], "cultureLead": "18px", "heroPadding": "80px" }
+  ],
+  "result": "Laptop 1280px and below are unchanged. At 1440px and above the Home H1 is 64px, section headings are 60px, lead copy is 18px, and hero vertical padding is 80px. No horizontal overflow at any checked width."
+}

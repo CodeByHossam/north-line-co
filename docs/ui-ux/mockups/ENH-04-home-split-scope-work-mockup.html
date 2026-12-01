@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ENH-04 Home scope / work split — before / after</title>
+    <style>
+      :root {
+        --night: #0c1421;
+        --sand: #e7e2d8;
+        --sand-deep: #ebe6dc;
+        --ink: #121d2f;
+        --muted: #5f5b53;
+        --line: #cac3b5;
+        --signal: #ff5722;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--night);
+        color: #dbe2f5;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        line-height: 1.5;
+      }
+      .bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 24px;
+        border-bottom: 1px solid #2d3543;
+        background: #141c29;
+      }
+      .tag {
+        border: 1px solid var(--signal);
+        color: var(--signal);
+        font: 600 12px/1 ui-monospace, monospace;
+        letter-spacing: 0.04em;
+        padding: 8px 10px;
+      }
+      .meta { color: #cac6bd; font: 12px/1.4 ui-monospace, monospace; }
+      main { display: grid; grid-template-columns: 1fr; gap: 1px; background: #2d3543; }
+      .panel { padding: 40px 32px 56px; }
+      .before { background: var(--sand-deep); color: var(--ink); }
+      .after { background: var(--night); }
+      .label {
+        margin: 0 0 24px;
+        font: 600 13px/1.2 ui-monospace, monospace;
+        letter-spacing: 0.04em;
+      }
+      .section {
+        max-width: 1200px;
+        margin: 0 auto;
+        border: 1px solid var(--line);
+      }
+      .before .section { border-color: var(--ink); }
+      .head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 16px 20px;
+        border-bottom: 2px solid currentColor;
+      }
+      .kicker { font: 12px/1.4 ui-monospace, monospace; color: var(--muted); }
+      h2 { margin: 6px 0 0; font-size: 32px; line-height: 1.08; font-weight: 600; }
+      .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 20px; }
+      .block { padding: 16px; border: 1px solid var(--line); min-width: 0; }
+      .before .block { border-color: var(--line); }
+      h3 { margin: 0 0 12px; font-size: 18px; font-weight: 600; }
+      ol { margin: 0; padding-left: 20px; }
+      li { padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; }
+      .note { margin: 14px 0 0; font: 12px/1.5 ui-monospace, monospace; color: var(--muted); }
+      .after .section + .section { margin-top: 24px; }
+      .after .section { background: var(--sand); color: var(--ink); }
+      .after .second { background: var(--sand-deep); }
+      .stack { padding: 20px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+      .chip { border: 1px solid var(--line); padding: 6px 8px; font: 12px/1 ui-monospace, monospace; }
+      @media (max-width: 860px) {
+        .panel { padding: 32px 20px 48px; }
+        .cols { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <span class="tag">MOCKUP, NOT THE BUILD</span>
+      <span class="meta">ENH-04 · Home scope / work split · no copy or palette changes</span>
+    </div>
+    <main>
+      <section class="panel before">
+        <p class="label">Before — one dense Section 02 block</p>
+        <div class="section">
+          <div class="head">
+            <div>
+              <div class="kicker">Section 02 / scope and built work</div>
+              <h2>A clearer rhythm across the site</h2>
+            </div>
+            <div class="kicker">Representative scope and built-work register</div>
+          </div>
+          <div class="cols">
+            <div class="block">
+              <h3>What the work covers</h3>
+              <ol>
+                <li>01 / Site preparation</li>
+                <li>02 / Structure and envelope</li>
+                <li>03 / Interior build-out</li>
+                <li>04 / Inspection support</li>
+              </ol>
+              <p class="note">All services →</p>
+            </div>
+            <div class="block">
+              <h3>Selected work</h3>
+              <p class="note">Three representative scopes from the 12-entry register.</p>
+              <div class="chips">
+                <span class="chip">Waterfront structures</span>
+                <span class="chip">Adaptive reuse</span>
+                <span class="chip">Community buildings</span>
+              </div>
+              <p class="note">See all 12 projects →</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel after">
+        <p class="label">After — two full-width sections</p>
+        <div class="section">
+          <div class="head">
+            <div>
+              <div class="kicker">Section 02 / scope register</div>
+              <h2>A clearer rhythm across the site</h2>
+            </div>
+            <div class="kicker">Representative scope register</div>
+          </div>
+          <div class="stack">
+            <h3>What the work covers</h3>
+            <ol>
+              <li>01 / Site preparation</li>
+              <li>02 / Structure and envelope</li>
+              <li>03 / Interior build-out</li>
+              <li>04 / Inspection support</li>
+            </ol>
+            <p class="note">All services →</p>
+          </div>
+        </div>
+        <div class="section second">
+          <div class="head">
+            <div>
+              <div class="kicker">Section 03 / representative work</div>
+              <h2>Selected work</h2>
+            </div>
+            <div class="kicker">Register snapshot</div>
+          </div>
+          <div class="stack">
+            <p class="note">Three representative scopes from the 12-entry Malaysia and Taiwan register. Details remain pending until verified records are supplied.</p>
+            <div class="chips">
+              <span class="chip">Waterfront structures</span>
+              <span class="chip">Adaptive reuse</span>
+              <span class="chip">Community buildings</span>
+            </div>
+            <p class="note">See all 12 projects →</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

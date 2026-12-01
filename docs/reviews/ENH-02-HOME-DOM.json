@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "build": "npm run verify: typecheck/build clean; 333 static checks passed / 0 failed",
+  "method": "Built export served at http://127.0.0.1:4173/; same-origin iframes used to emulate each viewport width. Browser console errors: 0.",
+  "homeBreakpoints": [
+    { "width": 1440, "h1Count": 1, "overflow": false, "brokenImages": [], "heroColumns": 2, "servicesColumns": 2, "processHeaderColumns": 2, "aboutColumns": 2, "processCards": 4, "workRows": 3 },
+    { "width": 1024, "h1Count": 1, "overflow": false, "brokenImages": [], "heroColumns": 2, "servicesColumns": 2, "processHeaderColumns": 2, "aboutColumns": 2, "processCards": 4, "workRows": 3 },
+    { "width": 861, "h1Count": 1, "overflow": false, "brokenImages": [], "heroColumns": 2, "servicesColumns": 2, "processHeaderColumns": 2, "aboutColumns": 2, "processCards": 4, "workRows": 3 },
+    { "width": 860, "h1Count": 1, "overflow": false, "brokenImages": [], "heroColumns": 1, "servicesColumns": 1, "processHeaderColumns": 1, "aboutColumns": 1, "processCards": 4, "workRows": 3 },
+    { "width": 768, "h1Count": 1, "overflow": false, "brokenImages": [], "heroColumns": 1, "servicesColumns": 1, "processHeaderColumns": 1, "aboutColumns": 1, "processCards": 4, "workRows": 3 },
+    { "width": 390, "h1Count": 1, "overflow": false, "brokenImages": [], "heroColumns": 1, "servicesColumns": 1, "processHeaderColumns": 1, "aboutColumns": 1, "processCards": 4, "workRows": 3 },
+    { "width": 320, "h1Count": 1, "overflow": false, "brokenImages": [], "heroColumns": 1, "servicesColumns": 1, "processHeaderColumns": 1, "aboutColumns": 1, "processCards": 4, "workRows": 3 }
+  ],
+  "allRoutes": {
+    "widths": [1440, 390],
+    "routes": ["/", "/services", "/projects", "/process", "/safety", "/about", "/contact", "/faq"],
+    "result": "Every route at both widths had exactly one H1, no horizontal overflow, and no broken images."
+  },
+  "truthScan": {
+    "checked": ["100%", "+28 D", "+4 WKS", "sq ft", "REG:", "COORD:", "DISPATCH", "14 / 42"],
+    "result": "No forbidden strings found in Home body text."
+  }
+}

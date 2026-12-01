@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Northline Build Co. mark">
+  <rect width="64" height="64" fill="#0c1421"/>
+  <path d="M14 48V16h8l20 21V16h8v32h-8L22 27v21z" fill="#dbe2f5"/>
+  <rect x="8" y="56" width="48" height="4" fill="#ff5722"/>
+</svg>

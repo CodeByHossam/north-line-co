@@ -1,0 +1,16 @@
+ENH-04 verification — 2026-12-01
+Scope: Home-only split of the combined scope/work block into two sections.
+
+> npm run verify
+
+> northline-build-next@0.2.0 verify
+> npm run typecheck && npm run build && npm run check
+
+Typecheck: tsc --noEmit — passed
+Build: next build — compiled successfully; all 10 static pages generated
+Static checks: node tools/check-static.mjs — STATIC CHECKS: 333 passed / 0 failed
+ALL STATIC CHECKS PASSED
+
+Built-page DOM checks are recorded in docs/reviews/ENH-04-HOME-SPLIT.json.
+Console errors: 0.
+No rendered screenshot sign-off is claimed.
