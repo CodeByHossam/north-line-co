@@ -29,8 +29,8 @@ export default function ProcessPage() {
       <PageIntro
         id="process-page-title"
         title="A build runs in four stages"
-        imageSrc="/img/hero-site.jpg"
-        imageAlt="Steel framing and scaffolding on an active construction site"
+        imageSrc="/img/process-stages.jpg"
+        imageAlt="Construction planning and process stages on site"
       >
         <p>
           The stage names are plain on purpose. Look, Plan, Build, and Hand over
