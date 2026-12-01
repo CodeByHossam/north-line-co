@@ -11,7 +11,7 @@
 
 **Table of contents:** `[QUICK COMMANDS]` · `[TECH_STACK]` · `[SYSTEM_FLOW]` · `[ARCHITECTURE]` · `[REQUIREMENTS]` · `[ENVIRONMENTS & SECRETS]` · `[DECISIONS]` · `[ORPHANS & PENDING]`
 
-**`[LAST_UPDATE]`** — `2026-12-01 · ENH-01, ENH-02, ENH-03, and ENH-04 approved and implemented; Home rebuilt from the supplied Tectonic Editorial mockup with truthful copy, larger desktop typography, and separate scope/work sections; D1B3 retained on shared shell and other routes`
+**`[LAST_UPDATE]`** — `2026-12-02 · ENH-01, ENH-02, ENH-03, ENH-04, and ENH-05 approved and implemented; full-site Tectonic rebuild complete (shared shell + all routes), fixed blurred header, lucide-react icons, CompanyDetails map, verified image set; `npm run verify` 355 static checks / 0 failed`
 
 Sibling memory: `ai-base/PROJECT_PLAN.md` holds task IDs, statuses, evidence, skills, session log, and next actions. `docs/USER_STORIES.md` holds user needs and acceptance criteria. All three were reconciled after the migration.
 

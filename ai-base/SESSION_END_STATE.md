@@ -1,6 +1,6 @@
 # SESSION END STATE
 
-- **Last session date:** 2026-11-30
+- **Last session date:** 2026-12-02
 
 - **Orientation for a new agent:**
   1. Read `ai-base/PROJECT_MAP.md` first — it describes what the code actually is.
@@ -41,7 +41,7 @@
   - O-003 / DEP-01 DEFERRED: owner-supplied company facts are published, but verified contact details, real project records, credentials, and licensed company photography are still required before publication. The 12 current project entries remain representative.
   - O-004: RESOLVED — 390 × 844 headless Chromium pass verified no overflow, mobile menu, single-column capability grid, and refreshed hero/footer.
   - O-005: old root HTML/CSS/assets retained intentionally; no destructive cleanup performed.
-  - O-006: no Git operations performed; Northline is not currently a Git repository.
+  - O-006: RESOLVED — Northline is now a Git repository; pushed to https://github.com/CodeByHossam/north-line-co.git (branch `main`). Creova-House portfolio entry also pushed to https://github.com/CodeByHossam/creova-house.git.
 
 - **Skills used this session (recorded in the plan):**
   - `engineering/web-project-planning`, `engineering/clean-code`, `engineering/code-quality`, `frontend/tailwind-conventions`, `frontend/react-component-patterns`, `frontend/react-hooks`, `design/accessibility-wcag`, `design/design-tokens`, `design/visual-craft`, `debugging-playbook`, `testing/testing-strategy`, `testing/e2e-testing`, `architecture/web-security`, `workflow/env-and-secrets`, `browser`.

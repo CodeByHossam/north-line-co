@@ -83,12 +83,30 @@ export default function AboutPage() {
               actually moved.
             </p>
           </div>
-          <div className="overflow-hidden border border-tectonic-line bg-tectonic-lowest">
-            <ResponsiveImage
-              src="/img/engineers-discuss.webp"
-              alt="Construction workers discussing building plans"
-              className="aspect-[4/3]"
-            />
+          <div className="overflow-hidden border border-tectonic-line bg-tectonic-lowest p-1">
+            <div className="relative border border-tectonic-highest">
+              <span
+                aria-hidden="true"
+                className="absolute -left-1 -top-1 z-20 h-2.5 w-2.5 border-l-2 border-t-2 border-tectonic-signal"
+              />
+              <span
+                aria-hidden="true"
+                className="absolute -right-1 -top-1 z-20 h-2.5 w-2.5 border-r-2 border-t-2 border-tectonic-signal"
+              />
+              <span
+                aria-hidden="true"
+                className="absolute -bottom-1 -left-1 z-20 h-2.5 w-2.5 border-b-2 border-l-2 border-tectonic-signal"
+              />
+              <span
+                aria-hidden="true"
+                className="absolute -bottom-1 -right-1 z-20 h-2.5 w-2.5 border-b-2 border-r-2 border-tectonic-signal"
+              />
+              <ResponsiveImage
+                src="/img/engineers-discuss.webp"
+                alt="Construction workers discussing building plans"
+                className="aspect-[4/3]"
+              />
+            </div>
           </div>
         </div>
       </section>
