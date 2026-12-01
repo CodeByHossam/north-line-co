@@ -329,8 +329,8 @@ export default function HomePage() {
         <div className="container-shell grid gap-12 py-16 md:py-24 min-[861px]:grid-cols-[0.85fr_1.15fr] min-[861px]:items-center min-[861px]:gap-16">
           <figure className="m-0 border border-tectonic-line bg-tectonic-line p-1">
             <ResponsiveImage
-              src="/img/mockup-ironworkers.jpg"
-              alt="Ironworkers securing a steel I-beam on an open construction framework"
+              src="/img/worksite-culture.jpg"
+              alt="A worksite culture on an active construction site"
               className="aspect-[4/3]"
             />
             <figcaption className="mt-1 px-2 py-2 font-mono text-meta text-tectonic-muted">

@@ -391,6 +391,7 @@ const publicFiles = [
   "public/fonts/barlow-condensed-600.woff2",
   "public/fonts/barlow-condensed-700.woff2",
   "public/fonts/source-sans-3-latin.woff2",
+  "public/img/worksite-culture.jpg",
   "public/img/engineers-discuss.webp",
   "public/img/about-worker.jpg",
   "public/img/hero-crane-sunset.jpg",
