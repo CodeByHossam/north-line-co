@@ -233,7 +233,7 @@ function NavLink({
   onNavigate,
 }: NavLinkProps) {
   const styles = cx(
-    "border-b-2 py-1 font-medium",
+    "border-b-2 py-1 font-medium transition-[border-color,color,text-decoration-color] duration-300 ease-crisp",
     isCurrent ? currentToneStyles[tone] : cx(navToneStyles[tone], "no-underline"),
     className,
   );

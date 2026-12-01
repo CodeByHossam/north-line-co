@@ -85,8 +85,8 @@ export default function AboutPage() {
           </div>
           <div className="overflow-hidden border border-tectonic-line bg-tectonic-lowest">
             <ResponsiveImage
-              src="/img/about-worker.jpg"
-              alt="Two ironworkers erecting a steel frame on a construction site"
+              src="/img/engineers-drawings.jpg"
+              alt="Engineers reviewing construction drawings on site"
               className="aspect-[4/3]"
             />
           </div>
