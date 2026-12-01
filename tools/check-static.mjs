@@ -395,6 +395,7 @@ const publicFiles = [
   "public/img/engineers-discuss.webp",
   "public/img/about-worker.jpg",
   "public/img/hero-crane-sunset.jpg",
+  "public/img/theodolite-survey.webp",
   "public/img/process-stages.jpg",
   "public/img/hero-site.jpg",
   "public/img/project-cranes.jpg",

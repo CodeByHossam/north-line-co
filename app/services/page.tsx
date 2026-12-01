@@ -44,8 +44,8 @@ export default function ServicesPage() {
       <PageIntro
         id="services-page-title"
         title="What we take on"
-        imageSrc="/img/site-survey.jpg"
-        imageAlt="Site survey and measurement on an active construction site"
+        imageSrc="/img/theodolite-survey.webp"
+        imageAlt="Construction worker using a theodolite surveying instrument"
       >
         <p>{companyDetails.description}</p>
         <p>
