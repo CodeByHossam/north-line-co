@@ -27,7 +27,7 @@ const focusOnDark =
 
 const navToneStyles: Record<NavTone, string> = {
   onDark: cx(
-    "border-transparent text-tectonic-secondary no-underline hover:text-tectonic-on",
+    "border-transparent text-tectonic-secondary hover:text-tectonic-on",
     focusOnDark,
   ),
 };
@@ -234,8 +234,7 @@ function NavLink({
 }: NavLinkProps) {
   const styles = cx(
     "border-b-2 py-1 font-medium",
-    navToneStyles[tone],
-    isCurrent && currentToneStyles[tone],
+    isCurrent ? currentToneStyles[tone] : cx(navToneStyles[tone], "no-underline"),
     className,
   );
 
