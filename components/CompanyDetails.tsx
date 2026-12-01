@@ -7,7 +7,7 @@ type CompanyDetailsProps = {
 export function CompanyDetails({ id }: CompanyDetailsProps) {
   return (
     <section aria-labelledby={id} className="py-16 md:py-24">
-      <div className="container-shell grid gap-12 md:grid-cols-[0.9fr_1.1fr] md:items-start md:gap-16">
+      <div className="container-shell grid gap-12 md:grid-cols-[0.9fr_1.1fr] md:items-stretch md:gap-16">
         <div className="flex flex-col gap-6">
           <div>
             <h2 id={id} className="text-section text-tectonic-ink">
@@ -22,13 +22,13 @@ export function CompanyDetails({ id }: CompanyDetailsProps) {
             </p>
           </div>
 
-          <div className="overflow-hidden border border-tectonic-line bg-tectonic-lowest">
+          <div className="overflow-hidden border border-tectonic-line bg-tectonic-lowest flex-1 min-h-0 flex items-center justify-center">
             <iframe
               title="Map of a roundabout in Melaka, Malaysia"
               src="https://www.google.com/maps?q=roundabout+Melaka+Malaysia&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="block aspect-square w-full border-0"
+              className="block aspect-square w-full max-h-full border-0"
             />
           </div>
           <p className="font-mono text-meta text-tectonic-muted">

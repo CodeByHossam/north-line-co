@@ -345,6 +345,14 @@ const projectImages: readonly ProjectImage[] = [
     src: "/img/project-waterfront-interface.jpg",
     alt: "Waterfront interface and public realm",
   },
+  {
+    src: "/img/project-site-a.jpg",
+    alt: "Construction site with crane and framing",
+  },
+  {
+    src: "/img/project-site-b.jpg",
+    alt: "Active building construction with scaffolding",
+  },
 ];
 
 function createRepresentativeProject(
@@ -388,7 +396,7 @@ export const representativeProjects: readonly RepresentativeProject[] = [
     description:
       "Retaining edges and public routes planned around tide, access, and exposure.",
     country: "Malaysia",
-    imageIndex: 5,
+    imageIndex: 2,
   }),
   createRepresentativeProject(4, {
     title: "Community hall",
@@ -402,21 +410,21 @@ export const representativeProjects: readonly RepresentativeProject[] = [
     description:
       "Practical envelope and service routes drawn for day-one operations.",
     country: "Malaysia",
-    imageIndex: 6,
+    imageIndex: 4,
   }),
   createRepresentativeProject(6, {
     title: "Site preparation package",
     description:
       "Survey, access, temporary services, and protection written before the first package.",
     country: "Malaysia",
-    imageIndex: 0,
+    imageIndex: 5,
   }),
   createRepresentativeProject(7, {
     title: "Civic structure",
     description:
       "A comparable public-building scope shown in the same record format.",
     country: "Taiwan",
-    imageIndex: 1,
+    imageIndex: 6,
   }),
   createRepresentativeProject(8, {
     title: "Workplace envelope",
@@ -444,7 +452,7 @@ export const representativeProjects: readonly RepresentativeProject[] = [
     description:
       "New work inside an existing frame, sequenced around the fabric that stays.",
     country: "Taiwan",
-    imageIndex: 0,
+    imageIndex: 10,
   }),
   createRepresentativeProject(12, {
     title: "Close-out package",
