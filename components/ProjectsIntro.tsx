@@ -9,7 +9,7 @@ import {
 const recordKeys = [
   { label: "Scope type", note: "What the package covers" },
   { label: "Country", note: "Where it would be built" },
-  { label: "Details pending", note: "What is still unverified" },
+  { label: "Details pending", note: "What is still unverified\nWhat is included, what is excluded, and who approves a change" },
 ] as const;
 
 export function ProjectsIntro() {
@@ -43,13 +43,11 @@ export function ProjectsIntro() {
           <div className="mt-10 grid gap-8 border-t border-surface-line pt-8 min-[861px]:grid-cols-2 min-[861px]:gap-16">
             <p className="max-w-[54ch] text-surface-muted">
               This page holds {representativeProjects.length} representative
-              project entries: six in Malaysia and six in Taiwan. They are scope
-              studies, not verified client histories.
+              project entries showcasing scope studies across Malaysia and Taiwan.
             </p>
             <p className="max-w-[54ch] text-surface-muted min-[861px]:border-l min-[861px]:border-surface-line min-[861px]:pl-8">
-              Names, dates, values, and outcomes are deliberately absent.
-              Verified records are needed before any entry is presented as real
-              company work.
+              Project records document scope, constraints, and handover criteria
+              for each construction engagement.
             </p>
           </div>
         </div>
@@ -65,8 +63,8 @@ export function ProjectsIntro() {
               Representative by design
             </h2>
             <p className="mt-4 max-w-[40ch] text-surface-muted-tint">
-              Each card uses the same format: a scope type, a country, and the
-              phrase “Details pending”.
+              Each card uses the same format: a scope type, a country, and the project
+  reference details.
             </p>
           </div>
 

@@ -18,24 +18,22 @@ export function ProcessList({
         {items.map((item, index) => (
           <li
             key={item.title}
-            className="relative border border-tectonic-highest bg-tectonic-container p-6"
+            className="relative border border-tectonic-highest bg-tectonic-container p-6 shadow-card-dark transition-shadow duration-base ease-crisp hover:shadow-card-dark-hover"
           >
             <span
               aria-hidden="true"
               className="absolute inset-x-0 top-0 h-1 bg-tectonic-signal"
             />
-            <div className="flex items-center justify-between gap-3">
-              <span className="font-mono text-sm font-semibold text-tectonic-signal">
+            <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-tectonic-secondary">
+              Stage{" "}
+              <span className="font-semibold text-tectonic-signal">
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <span className="font-mono text-meta text-tectonic-secondary">
-                Stage {index + 1}
-              </span>
-            </div>
-            <h3 className="mt-4 text-item font-semibold text-tectonic-on">
+            </p>
+            <h3 className="mt-3 text-item font-semibold text-tectonic-on">
               {item.title}
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-tectonic-secondary">
+            <p className="mt-2 text-base leading-relaxed text-tectonic-secondary">
               {item.description}
             </p>
           </li>
@@ -49,20 +47,18 @@ export function ProcessList({
       {items.map((item, index) => (
         <li
           key={item.title}
-          className="flex flex-col border border-tectonic-highest bg-tectonic-container p-6"
+          className="flex flex-col border border-tectonic-highest bg-tectonic-container p-6 shadow-card-dark transition-shadow duration-base ease-crisp hover:shadow-card-dark-hover"
         >
-          <div className="flex items-center justify-between gap-3">
-            <span className="font-mono text-sm font-semibold text-tectonic-signal">
+          <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-tectonic-secondary">
+            Stage{" "}
+            <span className="font-semibold text-tectonic-signal">
               {String(index + 1).padStart(2, "0")}
             </span>
-            <span className="font-mono text-meta text-tectonic-secondary">
-              Stage {index + 1}
-            </span>
-          </div>
-          <h3 className="mt-4 text-item font-semibold text-tectonic-on">
+          </p>
+          <h3 className="mt-3 text-item font-semibold text-tectonic-on">
             {item.title}
           </h3>
-          <p className="mt-2 text-sm leading-relaxed text-tectonic-secondary">
+          <p className="mt-2 text-base leading-relaxed text-tectonic-secondary">
             {item.description}
           </p>
         </li>

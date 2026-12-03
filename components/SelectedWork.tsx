@@ -50,7 +50,7 @@ export function SelectedWork() {
         {workEntries.slice(0, 2).map((entry) => (
           <figure
             key={entry.title}
-            className="m-0 border border-tectonic-line bg-tectonic-line p-1"
+            className="m-0 border border-tectonic-line bg-tectonic-line p-1 shadow-card"
           >
             <ResponsiveImage
               src={entry.image.src}
@@ -74,7 +74,7 @@ export function SelectedWork() {
               {entry.title}
             </h3>
             <div>
-              <p className="text-sm leading-relaxed text-tectonic-ink">
+              <p className="text-base leading-relaxed text-tectonic-ink">
                 {entry.description}
               </p>
               <p className="mt-2 font-mono text-meta text-tectonic-muted">

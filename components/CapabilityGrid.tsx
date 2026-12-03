@@ -22,7 +22,7 @@ export function CapabilityGrid({ items }: CapabilityGridProps) {
       {items.map((item, index) => (
         <li
           key={item.title}
-          className="flex min-h-[13.5rem] flex-col justify-between bg-tectonic-sand-deep p-8 transition-colors duration-base ease-crisp"
+          className="flex min-h-[13.5rem] flex-col justify-between bg-tectonic-sand-deep p-8 shadow-card transition-shadow duration-base ease-crisp hover:shadow-card-hover"
         >
           <div className="flex items-center justify-between gap-4">
             <span className="font-mono text-meta tabular-nums text-tectonic-muted">
@@ -32,7 +32,7 @@ export function CapabilityGrid({ items }: CapabilityGridProps) {
           </div>
           <div className="mt-8">
             <h3 className="text-item text-tectonic-ink">{item.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed text-tectonic-muted">
+            <p className="mt-2 text-base leading-relaxed text-tectonic-muted">
               {item.description}
             </p>
           </div>

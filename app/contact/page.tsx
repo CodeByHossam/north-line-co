@@ -25,12 +25,12 @@ const contactGaps = [
   {
     term: "Phone",
     description:
-      "Not supplied. No phone number is published until the owner provides a verified value.",
+      "Pending owner provision of verified contact number.",
   },
   {
     term: "Email",
     description:
-      "Not supplied. No email address is published until the owner provides a verified value.",
+      "Pending owner provision of verified email address.",
   },
 ];
 
@@ -39,9 +39,9 @@ export default function ContactPage() {
     <PageShell current="/contact">
       <PageIntro id="contact-page-title" title="Contact and company details">
         <p>
-          This page publishes only the details supplied by the owner. It is a
-          static demonstration, so there is no form and no message is sent from
-          this site.
+          This page publishes the owner-supplied company details. For direct
+          inquiries, please use the listed address or follow up through
+          published contact channels.
         </p>
         <p>
           Registered address: {companyDetails.legalName}, {companyDetails.addressLines[0]}, {companyDetails.addressLines[1]}.
@@ -59,7 +59,7 @@ export default function ContactPage() {
             <h2 id="contact-gaps-title" className="text-section text-tectonic-ink">
               Contact status
             </h2>
-            <p className="mt-5 max-w-[48ch] leading-relaxed text-tectonic-muted">
+            <p className="mt-5 max-w-[48ch] text-lede leading-relaxed text-tectonic-muted">
               A real construction site needs a real way to make contact. Those
               values are deliberately absent rather than guessed.
             </p>

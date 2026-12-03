@@ -13,10 +13,10 @@ export function CompanyDetails({ id }: CompanyDetailsProps) {
             <h2 id={id} className="text-section text-tectonic-ink">
               Company details
             </h2>
-            <p className="mt-5 max-w-[52ch] text-tectonic-muted">
+            <p className="mt-5 max-w-[52ch] text-lede leading-relaxed text-tectonic-muted">
               {companyDetails.description}
             </p>
-            <p className="mt-4 max-w-[52ch] text-tectonic-muted">
+            <p className="mt-4 max-w-[52ch] text-base leading-relaxed text-tectonic-muted">
               These are the supplied facts. Phone and email were not supplied, so
               no phone number or email address is published.
             </p>
@@ -37,21 +37,21 @@ export function CompanyDetails({ id }: CompanyDetailsProps) {
         </div>
 
         <dl className="grid gap-4 border border-tectonic-line bg-tectonic-sand sm:grid-cols-2">
-          <div className="bg-tectonic-sand-deep p-6">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card">
             <dt className="font-mono text-meta text-tectonic-muted">
               Legal name
             </dt>
             <dd className="mt-2 font-medium text-tectonic-ink">{companyDetails.legalName}</dd>
           </div>
-          <div className="bg-tectonic-sand-deep p-6">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card">
             <dt className="font-mono text-meta text-tectonic-muted">
               Registration
             </dt>
-            <dd className="mt-2 font-mono text-sm tabular-nums text-tectonic-ink">
+            <dd className="mt-2 font-mono text-[0.9375rem] tabular-nums text-tectonic-ink">
               {companyDetails.registration}
             </dd>
           </div>
-          <div className="bg-tectonic-sand-deep p-6">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card">
             <dt className="font-mono text-meta text-tectonic-muted">
               Address
             </dt>
@@ -65,37 +65,37 @@ export function CompanyDetails({ id }: CompanyDetailsProps) {
               </address>
             </dd>
           </div>
-          <div className="bg-tectonic-sand-deep p-6">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card">
             <dt className="font-mono text-meta text-tectonic-muted">
               Website
             </dt>
-            <dd className="mt-2 font-mono text-sm text-tectonic-ink">{companyDetails.website}</dd>
+            <dd className="mt-2 font-mono text-[0.9375rem] text-tectonic-ink">{companyDetails.website}</dd>
           </div>
-          <div className="bg-tectonic-sand-deep p-6">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card">
             <dt className="font-mono text-meta text-tectonic-muted">
               Service area
             </dt>
-            <dd className="mt-2 text-sm leading-relaxed text-tectonic-ink">
+            <dd className="mt-2 text-base leading-relaxed text-tectonic-ink">
               {companyDetails.serviceArea}
             </dd>
           </div>
-          <div className="bg-tectonic-sand-deep p-6">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card">
             <dt className="font-mono text-meta text-tectonic-muted">
               Published project set
             </dt>
-            <dd className="mt-2 text-sm leading-relaxed text-tectonic-ink">
+            <dd className="mt-2 text-base leading-relaxed text-tectonic-ink">
               {companyDetails.projectCoverage}
             </dd>
           </div>
-          <div className="bg-tectonic-sand-deep p-6 sm:col-span-2">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card sm:col-span-2">
             <dt className="font-mono text-meta text-tectonic-muted">
               Business hours
             </dt>
             <dd className="mt-3">
-              <ul className="grid gap-4 text-sm text-tectonic-ink sm:grid-cols-3">
+              <ul className="grid gap-4 text-base text-tectonic-ink sm:grid-cols-3">
                 {companyDetails.hours.map((entry) => (
                   <li key={entry.label}>
-                    <span className="block text-xs text-tectonic-muted">
+                    <span className="block text-[0.8125rem] text-tectonic-muted">
                       {entry.label}
                     </span>
                     <span className="mt-0.5 block font-medium">{entry.value}</span>
@@ -104,11 +104,11 @@ export function CompanyDetails({ id }: CompanyDetailsProps) {
               </ul>
             </dd>
           </div>
-          <div className="bg-tectonic-sand-deep p-6 sm:col-span-2">
+          <div className="bg-tectonic-sand-deep p-6 shadow-card sm:col-span-2">
             <dt className="font-mono text-meta text-tectonic-muted">
               Contact status
             </dt>
-            <dd className="mt-2 text-sm leading-relaxed text-tectonic-ink">
+            <dd className="mt-2 text-base leading-relaxed text-tectonic-ink">
               Verified phone and email details were not supplied. Publication
               waits for those values.
             </dd>

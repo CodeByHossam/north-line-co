@@ -2,7 +2,7 @@ import { frequentlyAskedQuestions } from "@/lib/content";
 
 export function FaqList() {
   return (
-    <div className="divide-y divide-tectonic-highest border border-tectonic-highest bg-tectonic-low text-tectonic-on">
+    <div className="divide-y divide-tectonic-highest border border-tectonic-highest bg-tectonic-low text-tectonic-on shadow-card-dark">
       {frequentlyAskedQuestions.map((item, index) => (
         <details
           key={item.question}

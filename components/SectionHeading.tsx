@@ -20,17 +20,17 @@ export function SectionHeading({
   action,
 }: SectionHeadingProps) {
   return (
-    <div className="mb-10">
+    <div className="mb-12">
       <h2
         id={id}
         className={cx("text-section", onTint ? "text-tectonic-ink" : "text-tectonic-on")}
       >
         {title}
       </h2>
-      <div className="mt-6 max-w-[54ch]">
+      <div className="mt-5 max-w-[56ch]">
         <p
           className={cx(
-            "max-w-[54ch]",
+            "max-w-[56ch] text-lede leading-relaxed",
             onTint ? "text-tectonic-muted" : "text-tectonic-secondary",
           )}
         >

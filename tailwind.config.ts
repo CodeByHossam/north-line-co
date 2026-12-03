@@ -67,15 +67,18 @@ const config: Config = {
       },
       fontSize: {
         display: [
-          "clamp(3.4rem, 7vw, 6rem)",
-          { lineHeight: "1.04", letterSpacing: "-0.02em" },
+          "clamp(2.75rem, 5.2vw, 4.25rem)",
+          { lineHeight: "1.02", letterSpacing: "-0.025em" },
         ],
         section: [
-          "clamp(2.1rem, 4.6vw, 3.6rem)",
-          { lineHeight: "1.08", letterSpacing: "-0.01em" },
+          "clamp(1.875rem, 3.6vw, 2.75rem)",
+          { lineHeight: "1.1", letterSpacing: "-0.015em" },
         ],
         item: ["1.25rem", { lineHeight: "1.3", letterSpacing: "-0.01em" }],
-        lede: ["1.125rem", { lineHeight: "1.6" }],
+        lede: [
+          "clamp(1.0625rem, 0.9vw + 0.75rem, 1.25rem)",
+          { lineHeight: "1.6" },
+        ],
         meta: ["0.75rem", { lineHeight: "1.4" }],
         "tectonic-hero": [
           "clamp(2.25rem, 4.4vw, 2.75rem)",
@@ -84,6 +87,15 @@ const config: Config = {
       },
       maxWidth: {
         shell: "1320px",
+      },
+      boxShadow: {
+        card: "0 1px 2px rgba(18, 29, 47, 0.05), 0 10px 24px -14px rgba(18, 29, 47, 0.28)",
+        "card-hover":
+          "0 2px 4px rgba(18, 29, 47, 0.07), 0 18px 36px -16px rgba(18, 29, 47, 0.38)",
+        "card-dark":
+          "inset 0 1px 0 rgba(219, 226, 245, 0.05), 0 12px 28px -16px rgba(0, 0, 0, 0.85)",
+        "card-dark-hover":
+          "inset 0 1px 0 rgba(219, 226, 245, 0.09), 0 18px 38px -16px rgba(0, 0, 0, 0.95)",
       },
       transitionDuration: {
         base: "180ms",

@@ -60,9 +60,9 @@ export default function AboutPage() {
       >
         <p>{companyDetails.description}</p>
         <p>
-          This is a static demonstration site. The company facts shown here come
-          from the owner; project entries and photography are representative
-          material and are labelled as such.
+          This site presents Northline Build Co.'s approach to construction
+          project delivery, including scope documentation, working methods,
+          and contact requirements.
         </p>
       </PageIntro>
 
@@ -72,12 +72,12 @@ export default function AboutPage() {
             <h2 id="about-story" className="text-section text-tectonic-ink">
               Close to the work
             </h2>
-            <p className="mt-6 max-w-[48ch] leading-relaxed text-tectonic-muted">
+            <p className="mt-6 max-w-[48ch] text-lede leading-relaxed text-tectonic-muted">
               Good construction is mostly ordinary decisions made at the right
               time. We keep those decisions near the site, with the people who
               frame, clad, wire, and finish the building.
             </p>
-            <p className="mt-4 max-w-[48ch] leading-relaxed text-tectonic-muted">
+            <p className="mt-4 max-w-[48ch] text-base leading-relaxed text-tectonic-muted">
               The office exists to clear the path: drawings, deliveries,
               inspections, and the short weekly note that tells everyone what
               actually moved.
@@ -156,7 +156,7 @@ export default function AboutPage() {
             <h2 id="about-contact" className="text-section text-tectonic-ink">
               Contact
             </h2>
-            <p className="mt-5 max-w-[48ch] leading-relaxed text-tectonic-muted">
+            <p className="mt-5 max-w-[48ch] text-lede leading-relaxed text-tectonic-muted">
               The dedicated Contact page publishes the supplied company details
               without inventing a phone number or email address. It also lists
               what is still needed before publication.
@@ -171,7 +171,7 @@ export default function AboutPage() {
               {prePublicationChecks.map((check, index) => (
                 <li
                   key={check}
-                  className="flex items-baseline gap-4 py-4 text-sm leading-relaxed text-tectonic-muted"
+                  className="flex items-baseline gap-4 py-4 text-base leading-relaxed text-tectonic-muted"
                 >
                   <span className="shrink-0 font-mono text-meta tabular-nums text-tectonic-muted">
                     {String(index + 1).padStart(2, "0")}

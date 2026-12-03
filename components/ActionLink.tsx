@@ -3,16 +3,24 @@ import type { ReactNode } from "react";
 import { cx } from "@/lib/cx";
 
 type ActionVariant = "primary" | "secondary" | "text" | "light" | "outlineLight";
+type ActionWeight = "normal" | "semibold" | "bold";
 
 type ActionLinkProps = {
   href: string;
   children: ReactNode;
   variant?: ActionVariant;
+  weight?: ActionWeight;
   className?: string;
 };
 
 const baseStyles =
-  "group inline-flex min-h-12 items-center justify-center gap-2 border px-6 text-sm font-semibold tracking-[0.01em] no-underline transition-[background-color,border-color,color,transform] duration-base ease-crisp active:translate-y-px";
+  "group inline-flex min-h-12 items-center justify-center gap-2 border px-6 text-sm tracking-[0.01em] no-underline transition-[background-color,border-color,color,transform] duration-base ease-crisp active:translate-y-px";
+
+const weightStyles: Record<ActionWeight, string> = {
+  normal: "font-normal",
+  semibold: "font-semibold",
+  bold: "font-bold",
+};
 
 const variantStyles: Record<ActionVariant, string> = {
   primary: cx(
@@ -46,13 +54,19 @@ export function ActionLink({
   href,
   children,
   variant = "primary",
+  weight = "semibold",
   className,
 }: ActionLinkProps) {
   return (
     <Link
       href={href}
       prefetch={false}
-      className={cx(baseStyles, variantStyles[variant], className)}
+      className={cx(
+        baseStyles,
+        weightStyles[weight],
+        variantStyles[variant],
+        className,
+      )}
     >
       <span>{children}</span>
       {variant === "text" ? (

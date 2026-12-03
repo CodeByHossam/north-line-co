@@ -40,7 +40,7 @@ const currentToneStyles: Record<NavTone, string> = {
 };
 
 const contactStyles =
-  "inline-flex min-h-10 items-center justify-center border border-tectonic-high bg-tectonic-container px-4 text-sm font-semibold text-tectonic-on no-underline transition-[background-color,border-color,color,transform] duration-base ease-crisp hover:border-action hover:bg-action hover:text-action-ink focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-tectonic-on focus-visible:ring-offset-2 focus-visible:ring-offset-tectonic-low active:translate-y-px";
+  "inline-flex min-h-10 items-center justify-center border border-tectonic-high bg-tectonic-container px-4 text-[14px] font-semibold text-tectonic-on no-underline transition-[background-color,border-color,color,transform] duration-base ease-crisp hover:border-action hover:bg-action hover:text-action-ink focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-tectonic-on focus-visible:ring-offset-2 focus-visible:ring-offset-tectonic-low active:translate-y-px lg:text-[15px]";
 
 const contactCurrentStyles = "border-action bg-action text-action-ink";
 
@@ -108,9 +108,9 @@ export function SiteHeader({ current }: SiteHeaderProps) {
       )}
     >
       <div className="border-b border-tectonic-high bg-tectonic-low text-tectonic-on">
-        <div className="container-shell flex min-h-8 items-center justify-between gap-4 text-xs leading-[1.4] text-tectonic-secondary">
+        <div className="container-shell flex min-h-8 items-center justify-between gap-4 text-[13px] leading-[1.45] text-tectonic-secondary">
           <span>Melaka · Central &amp; Southern Region</span>
-          <span className="hidden font-mono text-[11px] sm:inline">
+          <span className="hidden font-mono text-xs sm:inline">
             Demonstration site · Melaka · Mon–Sat 8:30–5:30
           </span>
         </div>
@@ -129,7 +129,7 @@ export function SiteHeader({ current }: SiteHeaderProps) {
                   icon={navIcons[item.href]}
                   isCurrent={item.href === current}
                   tone="onDark"
-                  className="inline-flex min-h-11 items-center text-sm"
+                  className="inline-flex min-h-11 items-center text-[14px] lg:text-[15px]"
                 />
               </li>
             ))}

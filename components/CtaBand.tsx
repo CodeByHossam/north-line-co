@@ -25,7 +25,7 @@ export function CtaBand({
           <h2 id={id} className="text-section text-tectonic-on">
             {title}
           </h2>
-          <p className="mt-3 max-w-[54ch] text-lede leading-relaxed text-tectonic-secondary">
+          <p className="mt-4 max-w-[54ch] text-lede leading-relaxed text-tectonic-secondary">
             {description}
           </p>
         </div>

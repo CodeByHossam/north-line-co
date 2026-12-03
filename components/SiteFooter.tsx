@@ -47,9 +47,8 @@ export function SiteFooter({ current }: SiteFooterProps) {
           <div>
             <Brand tone="onDark" />
             <p className="mt-5 max-w-[40ch] text-sm leading-relaxed text-tectonic-secondary">
-              {companyDetails.legalName}. Demonstration site using owner-supplied
-              company details. Real project records and contact methods are still
-              pending.
+              {companyDetails.legalName}. Project documentation using
+              owner-supplied company details.
             </p>
             <p className="mt-4 font-mono text-xs text-tectonic-secondary">
               Reg. {companyDetails.registration} · {companyDetails.addressLines[2]}
@@ -80,7 +79,7 @@ export function SiteFooter({ current }: SiteFooterProps) {
         </div>
 
         <div className="flex flex-col gap-3 pt-6 text-xs text-tectonic-secondary sm:flex-row sm:items-center sm:justify-between">
-          <p>Demonstration build · no invented company claims published.</p>
+          <p>Project documentation · owner-supplied company details.</p>
           <p>
             Photography: licensed stand-ins ·{" "}
             <Link

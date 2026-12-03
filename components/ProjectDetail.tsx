@@ -46,10 +46,10 @@ export function ProjectDetail({
               key={fact.label}
               className="grid gap-2 border-b border-tectonic-line py-4 sm:grid-cols-[96px_1fr] sm:gap-6"
             >
-              <span className="font-body text-xs font-medium text-tectonic-ink">
+              <span className="font-body text-[0.8125rem] font-medium text-tectonic-ink">
                 {fact.label}
               </span>
-              <p className="text-sm leading-relaxed text-tectonic-muted">
+              <p className="text-base leading-relaxed text-tectonic-muted">
                 {fact.text}
               </p>
             </div>

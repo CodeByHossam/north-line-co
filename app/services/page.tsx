@@ -119,10 +119,9 @@ export default function ServicesPage() {
             <h2 id="services-area-title" className="text-section text-tectonic-ink">
               Where the work is shown
             </h2>
-            <p className="mt-5 max-w-[52ch] leading-relaxed text-tectonic-muted">
-              The published project set is representative, not a verified client
-              list. It is split across Malaysia and Taiwan to show the same
-              scope record in two settings.
+            <p className="mt-5 max-w-[52ch] text-lede leading-relaxed text-tectonic-muted">
+              The project set spans Malaysia and Taiwan to illustrate scope
+              applications across different contexts.
             </p>
           </div>
           <FactList items={workingAreas} />

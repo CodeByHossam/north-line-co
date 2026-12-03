@@ -21,7 +21,9 @@ export function PageIntro({
       <h1 id={id} className="max-w-[14ch] text-display text-tectonic-on">
         {title}
       </h1>
-      <div className="mt-6 space-y-4 text-tectonic-secondary">{children}</div>
+      <div className="mt-6 max-w-[58ch] space-y-4 text-lede leading-relaxed text-tectonic-secondary">
+        {children}
+      </div>
     </div>
   );
 

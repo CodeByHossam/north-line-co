@@ -22,32 +22,28 @@ export const metadata: Metadata = {
 };
 
 const desktopHeroTitle =
-  "min-[1440px]:text-[4rem] min-[1440px]:leading-[0.98] min-[1440px]:tracking-[-0.03em]";
+  "min-[1440px]:text-[5.25rem] min-[1440px]:leading-[0.94] min-[1440px]:tracking-[-0.035em]";
 const desktopSectionHeading =
-  "min-[1440px]:text-[3.75rem] min-[1440px]:leading-[1.04] min-[1440px]:tracking-[-0.02em]";
-const desktopLede = "min-[1440px]:text-lg";
+  "min-[1440px]:text-[3rem] min-[1440px]:leading-[1.06] min-[1440px]:tracking-[-0.02em]";
+const desktopLede = "min-[1440px]:text-xl";
 
 export default function HomePage() {
   return (
     <PageShell current="/">
       <section
         aria-labelledby="home-title"
-        className="border-b border-tectonic-highest bg-tectonic-night text-tectonic-on min-[861px]:min-h-[calc(100vh_-_7rem)]"
+        className="border-b border-tectonic-highest bg-tectonic-night text-tectonic-on min-[861px]:flex min-[861px]:min-h-[calc(100vh_-_var(--header-height))] min-[861px]:flex-col min-[861px]:justify-center"
       >
         <div className="container-shell grid gap-8 py-12 min-[861px]:grid-cols-[1.15fr_0.85fr] min-[861px]:items-center min-[861px]:gap-12 lg:py-16 min-[1440px]:py-20">
           <div>
-            <p className="inline-flex items-center gap-2 border border-tectonic-highest bg-tectonic-container px-3 py-2 font-mono text-meta text-tectonic-secondary">
-              <span
-                aria-hidden="true"
-                className="h-2 w-2 shrink-0 bg-tectonic-signal"
-              />
+            <p className="inline-block max-w-full border border-tectonic-highest bg-tectonic-container px-3 py-1.5 font-mono text-[11px] uppercase leading-[1.6] tracking-[0.1em] text-tectonic-secondary">
               Northline Build Co. · Melaka · demonstration site
             </p>
 
             <h1
               id="home-title"
               className={cx(
-                "mt-6 max-w-[14ch] text-tectonic-hero font-semibold",
+                "mt-4 max-w-[12ch] text-[clamp(3rem,8.5vw,4.5rem)] font-semibold leading-[0.94] tracking-[-0.03em] text-tectonic-on min-[861px]:max-w-[14ch]",
                 desktopHeroTitle,
               )}
             >
@@ -56,7 +52,7 @@ export default function HomePage() {
 
             <p
               className={cx(
-                "mt-5 max-w-[52ch] text-base leading-relaxed text-tectonic-warm",
+                "mt-4 max-w-[46ch] text-lede leading-relaxed text-tectonic-warm",
                 desktopLede,
               )}
             >
@@ -66,36 +62,41 @@ export default function HomePage() {
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
-              <ActionLink href="/projects" variant="light">
+              <ActionLink href="/projects" variant="light" weight="bold">
                 See the work
               </ActionLink>
-              <ActionLink href="/about" variant="outlineLight">
+              <ActionLink
+                href="/about"
+                variant="outlineLight"
+                weight="normal"
+                className="text-[13px]"
+              >
                 Company details
               </ActionLink>
             </div>
 
             <dl className="mt-10 grid grid-cols-3 border-t border-tectonic-highest pt-5">
               <div>
-                <dt className="font-mono text-meta text-tectonic-secondary">
+                <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-tectonic-secondary/60">
                   Register
                 </dt>
-                <dd className="mt-2 font-mono text-sm tabular-nums text-tectonic-on">
+                <dd className="mt-1.5 font-display text-[1.125rem] font-bold leading-none tabular-nums text-tectonic-on min-[360px]:text-[1.375rem]">
                   12 entries
                 </dd>
               </div>
               <div className="border-l border-tectonic-highest pl-4">
-                <dt className="font-mono text-meta text-tectonic-secondary">
+                <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-tectonic-secondary/60">
                   Malaysia
                 </dt>
-                <dd className="mt-2 font-mono text-sm tabular-nums text-tectonic-on">
+                <dd className="mt-1.5 font-display text-[1.125rem] font-bold leading-none tabular-nums text-tectonic-on min-[360px]:text-[1.375rem]">
                   06 scopes
                 </dd>
               </div>
               <div className="border-l border-tectonic-highest pl-4">
-                <dt className="font-mono text-meta text-tectonic-secondary">
+                <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-tectonic-secondary/60">
                   Taiwan
                 </dt>
-                <dd className="mt-2 font-mono text-sm tabular-nums text-tectonic-on">
+                <dd className="mt-1.5 font-display text-[1.125rem] font-bold leading-none tabular-nums text-tectonic-on min-[360px]:text-[1.375rem]">
                   06 scopes
                 </dd>
               </div>
@@ -120,35 +121,21 @@ export default function HomePage() {
                 aria-hidden="true"
                 className="absolute -bottom-1 -right-1 z-20 h-2.5 w-2.5 border-b-2 border-r-2 border-tectonic-signal"
               />
-              <div className="relative">
-                <ResponsiveImage
-                  src="/img/mockup-hero.jpg"
-                  alt="A tower crane silhouetted against a dramatic industrial sunset"
-                  loading="eager"
-                  className="aspect-[4/3] max-[860px]:aspect-[16/9]"
-                />
-                <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-2 font-mono text-meta uppercase text-tectonic-secondary">
-                  <span className="bg-tectonic-lowest/90 px-1.5 py-0.5">
-                    Crane study
-                  </span>
-                  <span className="bg-tectonic-lowest/90 px-1.5 py-0.5 font-semibold text-tectonic-secondary">
-                    Active lift
-                  </span>
-                </div>
-              </div>
-              <div className="mt-1 flex items-center justify-between gap-2 border-t border-tectonic-highest bg-tectonic-low px-2 py-1.5 font-mono text-meta uppercase text-tectonic-secondary">
-                <span className="flex items-center gap-1.5">
-                  <span
-                    aria-hidden="true"
-                    className="h-1.5 w-1.5 rounded-full bg-tectonic-signal"
-                  />
-                  Licensed stand-in
-                </span>
-                <span>
-                  <LocalTime />
-                </span>
-              </div>
+              <ResponsiveImage
+                src="/img/hero-crane-sunset.jpg"
+                alt="A tower crane silhouetted against a dramatic industrial sunset"
+                width={1920}
+                height={1440}
+                loading="eager"
+                className="aspect-[4/3] max-[860px]:aspect-[16/9]"
+              />
             </div>
+            <figcaption className="mt-1 flex items-center justify-between gap-2 border-t border-tectonic-highest bg-tectonic-low px-2 py-1.5 font-mono text-[10px] uppercase tracking-[0.08em] text-tectonic-secondary">
+              <span>Licensed stand-in</span>
+              <span>
+                <LocalTime />
+              </span>
+            </figcaption>
           </figure>
         </div>
       </section>
@@ -161,8 +148,12 @@ export default function HomePage() {
         <div className="container-shell py-16 md:py-24">
           <header className="mb-10 border-b-2 border-tectonic-ink pb-5">
             <div>
-              <p className="font-mono text-meta text-tectonic-muted">
-                Section 02 / scope register
+              <p className="flex items-center gap-2 font-mono text-meta text-tectonic-muted">
+                <span className="text-sand-ink">02</span>
+                <span aria-hidden="true" className="text-tectonic-muted/60">
+                  ·
+                </span>
+                <span className="uppercase tracking-[0.1em]">Scope register</span>
               </p>
               <h2
                 id="home-system-title"
@@ -194,13 +185,16 @@ export default function HomePage() {
                 {capabilities.map((item, index) => (
                   <li
                     key={item.title}
-                    className="grid gap-2 border-b border-tectonic-line py-4 sm:grid-cols-[7.5rem_1fr] sm:gap-5"
+                    className="grid gap-2 border-b border-tectonic-line py-4 sm:grid-cols-[3rem_1fr] sm:gap-5"
                   >
-                    <span className="font-mono text-sm font-semibold text-tectonic-ink">
-                      {String(index + 1).padStart(2, "0")} / {item.title}
+                    <span className="font-mono text-sm font-semibold tabular-nums text-tectonic-ink sm:pt-1">
+                      {String(index + 1).padStart(2, "0")}
                     </span>
                     <div>
-                      <p className="text-sm leading-relaxed text-tectonic-ink">
+                      <span className="block text-item font-semibold text-tectonic-ink">
+                        {item.title}
+                      </span>
+                      <p className="mt-2 text-base leading-relaxed text-tectonic-ink">
                         {item.description}
                       </p>
                       <p className="mt-2 font-mono text-meta text-tectonic-muted">
@@ -255,8 +249,14 @@ export default function HomePage() {
         <div className="container-shell py-16 md:py-24">
           <header className="mb-8 border-b-2 border-tectonic-ink pb-5">
             <div>
-              <p className="font-mono text-meta text-tectonic-muted">
-                Section 03 / representative work
+              <p className="flex items-center gap-2 font-mono text-meta text-tectonic-muted">
+                <span className="text-sand-ink">03</span>
+                <span aria-hidden="true" className="text-tectonic-muted/60">
+                  ·
+                </span>
+                <span className="uppercase tracking-[0.1em]">
+                  Representative work
+                </span>
               </p>
               <h2
                 id="selected-work-title"
@@ -273,7 +273,7 @@ export default function HomePage() {
             </div>
           </header>
 
-          <p className="max-w-[68ch] text-sm leading-relaxed text-tectonic-muted">
+          <p className="max-w-[68ch] text-lede leading-relaxed text-tectonic-muted">
             Three representative scopes from the 12-entry Malaysia and Taiwan
             register. Scope and handover records shown for review.
           </p>
@@ -353,7 +353,7 @@ export default function HomePage() {
             </h2>
             <p
               className={cx(
-                "mt-5 max-w-[52ch] leading-relaxed text-tectonic-ink",
+                "mt-5 max-w-[52ch] text-lede leading-relaxed text-tectonic-ink",
                 desktopLede,
               )}
             >
@@ -364,7 +364,7 @@ export default function HomePage() {
 
             <div
               id="home-cta"
-              className="mt-8 border border-tectonic-highest bg-tectonic-night p-6 text-tectonic-on"
+              className="mt-8 border border-tectonic-highest bg-tectonic-night p-6 text-tectonic-on shadow-card-dark"
             >
               <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
                 <div>
@@ -374,7 +374,7 @@ export default function HomePage() {
                   <p className="mt-2 text-item font-semibold">
                     Tell us what you are planning
                   </p>
-                  <p className="mt-2 text-sm leading-relaxed text-tectonic-secondary">
+                  <p className="mt-2 text-base leading-relaxed text-tectonic-secondary">
                     Bring a drawing, a site constraint, or a rough brief.
                   </p>
                 </div>

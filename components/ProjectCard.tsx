@@ -22,7 +22,7 @@ export function ProjectCard({
   return (
     <article
       className={cx(
-        "group flex h-full flex-col border border-tectonic-line bg-tectonic-sand-deep transition-colors duration-base ease-crisp hover:border-tectonic-container",
+        "group flex h-full flex-col border border-tectonic-line bg-tectonic-sand-deep shadow-card transition-[box-shadow,border-color,transform] duration-base ease-crisp hover:-translate-y-1 hover:border-tectonic-container hover:shadow-card-hover",
         className,
       )}
     >
@@ -35,7 +35,7 @@ export function ProjectCard({
       </div>
       <div className="flex flex-1 flex-col p-6">
         <h3 className="text-item text-tectonic-sand-ink">{title}</h3>
-        <p className="mt-2 text-sm leading-relaxed text-tectonic-muted">
+        <p className="mt-2 text-base leading-relaxed text-tectonic-muted">
           {description}
         </p>
         <p className="mt-auto pt-5 font-mono text-meta text-tectonic-muted">

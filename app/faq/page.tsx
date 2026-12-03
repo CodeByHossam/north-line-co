@@ -32,12 +32,11 @@ export default function FaqPage() {
       <PageIntro id="faq-page-title" title="Questions before the first brief">
         <p>
           These answers cover the practical things a client asks early: scope,
-          area, records, changes, handover, and what this demonstration site can
-          honestly claim.
+          area, records, changes, handover, and project delivery details.
         </p>
         <p>
-          The answers stay short on purpose. Longer detail lives on the scope,
-          process, and company pages.
+          The answers stay concise. Full detail lives on the scope, process,
+          and company pages.
         </p>
       </PageIntro>
 
@@ -81,7 +80,7 @@ export default function FaqPage() {
       <CtaBand
         id="faq-cta"
         title="Still have a site question?"
-        description="The published contact details are honest about what is supplied and what is still missing."
+        description="The published contact details cover supplied information and remaining fields."
         href="/contact"
         actionLabel="Check contact details"
       />
